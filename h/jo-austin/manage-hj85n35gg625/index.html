@@ -86,6 +86,7 @@
       flex-shrink: 0;
       position: sticky;
       top: 72px;
+      margin-top: 32px;
       background: #fff;
       border-radius: var(--radius);
       box-shadow: var(--shadow);
@@ -160,6 +161,7 @@
       color: var(--light);
       margin: 32px 0 12px;
     }
+    .portal-page > .section-label:first-child { margin-top: 0; }
 
     /* ── Cards ── */
     .card {
@@ -790,6 +792,9 @@
 
     <div class="error-banner" id="error-banner"></div>
 
+    <!-- PAGE: listings -->
+    <div class="portal-page" data-page="listings">
+
     <!-- ── Your Listings ── -->
     <div class="section-label" id="sec-listings">Your Listings</div>
 
@@ -896,7 +901,7 @@ The remaining amount is to be paid 3 day(s) before arrival.</textarea>
           <div class="ical-feeds-list">
           <div class="ical-feed-row" data-url="https:&#x2F;&#x2F;www.airbnb.com&#x2F;calendar&#x2F;ical&#x2F;1280710848136631636.ics?t&#x3D;398ca224dcf54242b4de4d14b89fee8f">
             <span class="ical-feed-label">Calendar</span>
-            <span class="ical-feed-status">✓ Synced 3h ago</span>
+            <span class="ical-feed-status">✓ Synced 4h ago</span>
             
             <button class="btn-ghost ical-remove-btn" data-listing-id="1280710848136631636" data-url="https:&#x2F;&#x2F;www.airbnb.com&#x2F;calendar&#x2F;ical&#x2F;1280710848136631636.ics?t&#x3D;398ca224dcf54242b4de4d14b89fee8f" style="font-size:.75rem;">Remove</button>
           </div>
@@ -1073,7 +1078,7 @@ The remaining amount is to be paid 3 day(s) before arrival.</textarea>
           <div class="ical-feeds-list">
           <div class="ical-feed-row" data-url="https:&#x2F;&#x2F;www.airbnb.com&#x2F;calendar&#x2F;ical&#x2F;1280718313866356892.ics?t&#x3D;075a5a432ead4952832fbd7cb3c96751">
             <span class="ical-feed-label">Calendar</span>
-            <span class="ical-feed-status">✓ Synced 3h ago</span>
+            <span class="ical-feed-status">✓ Synced 4h ago</span>
             
             <button class="btn-ghost ical-remove-btn" data-listing-id="1280718313866356892" data-url="https:&#x2F;&#x2F;www.airbnb.com&#x2F;calendar&#x2F;ical&#x2F;1280718313866356892.ics?t&#x3D;075a5a432ead4952832fbd7cb3c96751" style="font-size:.75rem;">Remove</button>
           </div>
@@ -1198,6 +1203,11 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
       <div class="add-account-status" id="add-account-status"></div>
     </div>
 
+    </div><!-- /page listings -->
+
+    <!-- PAGE: content -->
+    <div class="portal-page" data-page="content" style="display:none">
+
     <!-- ── About You ── -->
     <div class="section-label" id="sec-about">About You</div>
     <div class="card about-host-card">
@@ -1252,6 +1262,11 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
       </div>
     </div>
 
+    </div><!-- /page content -->
+
+    <!-- PAGE: account -->
+    <div class="portal-page" data-page="account" style="display:none">
+
     <!-- ── Account ── -->
     <div class="section-label" id="sec-account">Account</div>
     <div class="card">
@@ -1265,6 +1280,11 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
         <span class="save-status" id="change-email-status" style="font-size:.8rem;"></span>
       </div>
     </div>
+
+    </div><!-- /page account -->
+
+    <!-- PAGE: branding -->
+    <div class="portal-page" data-page="branding" style="display:none">
 
     <!-- ── Branding ── -->
     <div class="section-label" id="sec-branding">Branding</div>
@@ -1387,6 +1407,11 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
       </div>
     </div>
 
+    </div><!-- /page branding -->
+
+    <!-- PAGE: content (guide) -->
+    <div class="portal-page" data-page="content" style="display:none">
+
     <!-- ── Content Management ── -->
     <div class="section-label" id="sec-guide">Local Guide</div>
 
@@ -1419,7 +1444,7 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
             <div class="article-dropdown" id="article-dd-0">
               <a href="https:&#x2F;&#x2F;stayeastaustin.com&#x2F;blog&#x2F;winter-in-austin-what-solo-travellers-should-know&#x2F;" target="_blank" rel="noopener">View →</a>
               <button class="refine-toggle" data-idx="0" data-slug="winter-in-austin-what-solo-travellers-should-know" data-title="Winter in Austin: What Solo Travellers Should Know">Refine</button>
-              <button class="social-trigger-btn" data-idx="0" data-slug="winter-in-austin-what-solo-travellers-should-know">Generate social assets</button>
+              <button class="social-refine-toggle" data-idx="0" data-slug="winter-in-austin-what-solo-travellers-should-know">Refine social assets</button>
               <button class="dd-delete article-delete-btn" data-idx="0" data-slug="winter-in-austin-what-solo-travellers-should-know" data-title="Winter in Austin: What Solo Travellers Should Know">Delete</button>
             </div>
           </div>
@@ -1433,6 +1458,12 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
           <textarea class="refine-input" placeholder="e.g. Rewrite the title to be more punchy, or update the Local Take section with a tip about parking on SoCo…" data-slug="winter-in-austin-what-solo-travellers-should-know"></textarea>
           <button class="refine-submit" data-idx="0" data-slug="winter-in-austin-what-solo-travellers-should-know">Send to agent →</button>
           <div class="content-status refine-status" id="refine-status-0"></div>
+        </div>
+        <div class="refine-panel" id="social-refine-panel-0">
+          <label>Ask the social agent to update the carousel for <strong>Winter in Austin: What Solo Travellers Should Know</strong></label>
+          <textarea class="social-refine-input" placeholder="e.g. Update the last slide with the URL directbooking.kypier.com/h/stayeastaustin, or change the headline on slide 2 to match the new title…" data-slug="winter-in-austin-what-solo-travellers-should-know"></textarea>
+          <button class="social-refine-submit" data-idx="0" data-slug="winter-in-austin-what-solo-travellers-should-know">Send to agent →</button>
+          <div class="content-status social-refine-status" id="social-refine-status-0"></div>
         </div>
         <div class="social-panel" id="social-panel-0">
           <div class="social-panel-label">
@@ -1454,31 +1485,31 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
             <div class="reel-script-body" id="reel-script-body-0" style="display:none;">
               <p style="font-size:.75rem;color:var(--muted);margin-bottom:8px;line-height:1.5;">Edit the voiceover and on-screen text, then download for CapCut or IG Reels.</p>
               <textarea class="reel-script-textarea" id="reel-script-text-0" data-idx="0" data-slug="winter-in-austin-what-solo-travellers-should-know" style="font-family:monospace;font-size:.78rem;min-height:220px;line-height:1.6;">REELS SCRIPT — Winter in Austin: What Solo Travellers Should Know
-Generated: 2026-11-23
+Generated: 2026-11-30
 
 [Scene 1 — 5s]
-Voiceover:    Austin in January might actually be better than Austin in June
+Voiceover:    Austin in January might actually be better than Austin in June.
 On screen:    Austin&#39;s secret season
 
 [Scene 2 — 5s]
-Voiceover:    Lady Bird Lake at 8am in winter. Light jacket. Almost no one there.
-On screen:    Trail with no crowd
+Voiceover:    Lady Bird Lake at 8am in winter. Light jacket. Almost nobody around.
+On screen:    Lady Bird Lake, 8am
 
 [Scene 3 — 5s]
-Voiceover:    Franklin Barbecue in January. Weekday. 45 minutes, not three hours.
-On screen:    45 min wait. Not 3 hrs.
+Voiceover:    Franklin Barbecue in January means 45 minutes, not three hours.
+On screen:    Franklin BBQ, shorter wait
 
 [Scene 4 — 5s]
-Voiceover:    South Congress is still SoCo in winter. Same vibe, way fewer people.
-On screen:    Same energy, less crowd
+Voiceover:    South Congress is still fully alive in winter. Less crowd, same vibe.
+On screen:    SoCo, all energy no crowds
 
 [Scene 5 — 5s]
-Voiceover:    60 degrees, slow mornings, no line for the good stuff. That&#39;s the move.
-On screen:    60 degrees in January
+Voiceover:    A slow afternoon on SoCo in a light jacket. That is the whole plan.
+On screen:    Slow afternoon, big payoff
 
 [Scene 6 — 5s]
-Voiceover:    Book directly at the link below. No fees, just the good rate.
-On screen:    Book direct. No fees.
+Voiceover:    Book directly at the link. No fees, no middleman, just Austin.
+On screen:    directbooking.kypier.com
 
 ---
 Add music via Instagram or CapCut before posting.</textarea>
@@ -1682,6 +1713,11 @@ Add music via Instagram or CapCut before posting.</textarea>
       </div>
     </div>
 
+    </div><!-- /page content guide -->
+
+    <!-- PAGE: payments -->
+    <div class="portal-page" data-page="payments" style="display:none">
+
     <!-- ── Payments ── -->
     <div class="section-label" id="sec-payments">Payments</div>
     <div class="card" id="payments-section">
@@ -1694,6 +1730,11 @@ Add music via Instagram or CapCut before posting.</textarea>
 
       </div>
     </div>
+
+    </div><!-- /page payments -->
+
+    <!-- PAGE: billing -->
+    <div class="portal-page" data-page="billing" style="display:none">
 
     <!-- ── Billing (Kypier subscription + credits) ── -->
     <div class="section-label" id="sec-billing">Billing</div>
@@ -1726,13 +1767,9 @@ Add music via Instagram or CapCut before posting.</textarea>
       </div>
     </div>
 
-    <!-- ── Ads placeholder ── -->
-    <div class="section-label">Services</div>
-    <div class="ads-placeholder">
-      <div class="ads-badge">Coming soon</div>
-      <h3>Services for your property</h3>
-      <p>Cleaning, linen turnover, maintenance, photography and more.<br>We'll recommend trusted vendors in your city.</p>
-    </div>
+    <!-- Services placeholder hidden until ready -->
+
+    </div><!-- /page billing -->
 
     </div><!-- /main -->
 
@@ -1754,51 +1791,33 @@ Add music via Instagram or CapCut before posting.</textarea>
   <script>
   (function () {
 
-    // ── Sidenav / mobnav active state ──────────────────────────────
+    // ── Page switching (sidenav / mobnav) ─────────────────────────
     (function() {
-      var sectionIds = ['sec-listings','sec-about','sec-contact','sec-branding','sec-domain','sec-guide','sec-billing','sec-payments'];
-      var sectionToNav = {
-        'sec-listings': 'listings',
-        'sec-about':    'content',
-        'sec-contact':  'content',
-        'sec-branding': 'branding',
-        'sec-domain':   'branding',
-        'sec-guide':    'content',
-        'sec-billing':  'billing',
-        'sec-payments': 'payments',
-      };
+      var currentPage = 'listings';
 
-      function setActive(section) {
-        document.querySelectorAll('.sidenav-item, .mobnav-item').forEach(function(el) {
-          el.classList.toggle('active', el.dataset.section === section);
+      function switchPage(page) {
+        currentPage = page;
+        // Show/hide page wrappers
+        document.querySelectorAll('.portal-page').forEach(function(el) {
+          el.style.display = el.dataset.page === page ? '' : 'none';
         });
+        // Update nav active state
+        document.querySelectorAll('.sidenav-item, .mobnav-item').forEach(function(el) {
+          el.classList.toggle('active', el.dataset.section === page);
+        });
+        // Scroll content area to top
+        window.scrollTo({ top: 0, behavior: 'instant' });
       }
 
-      // Scroll spy
-      var io = new IntersectionObserver(function(entries) {
-        entries.forEach(function(e) {
-          if (e.isIntersecting) setActive(sectionToNav[e.target.id] || 'listings');
-        });
-      }, { rootMargin: '-20% 0px -70% 0px' });
-
-      sectionIds.forEach(function(id) {
-        var el = document.getElementById(id);
-        if (el) io.observe(el);
-      });
-
-      // Click: smooth scroll + active
       document.querySelectorAll('.sidenav-item, .mobnav-item').forEach(function(el) {
         el.addEventListener('click', function(ev) {
-          var href = el.getAttribute('href');
-          if (!href || href[0] !== '#') return;
-          var target = document.getElementById(href.slice(1));
-          if (target) {
-            ev.preventDefault();
-            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            setActive(el.dataset.section);
-          }
+          ev.preventDefault();
+          switchPage(el.dataset.section);
         });
       });
+
+      // Expose for use by other JS (e.g. deep-link to billing)
+      window.switchPortalPage = switchPage;
     })();
 
     // ── Read session from magic link redirect ──────────────────────
@@ -1819,6 +1838,114 @@ Add music via Instagram or CapCut before posting.</textarea>
     var SLUG         = 'jo-austin';
     var MANAGE_TOKEN = 'hj85n35gg625';
     var API          = 'https://kypier.com/manage';
+
+    // ── Credits — fetch status + log, render Billing page ─────────
+    (function() {
+      var AGENT_LABELS = {
+        'content-agent':       'Blog article',
+        'social-carousel':     'Social carousel',
+        'social-reel-script':  'Reel script',
+        'about-refine':        'About refine',
+        'listing-about-refine':'Listing about refine',
+        'validation-agent':    'Site validation',
+        'landing-page-agent':  'Landing page',
+        'event-agent':         'Event content',
+      };
+
+      function renderCredits(status) {
+        var balEl  = document.getElementById('credits-balance');
+        var barEl  = document.getElementById('credits-bar');
+        var noteEl = document.getElementById('credits-reset-note');
+        if (!balEl) return;
+
+        if (status.balance === null) {
+          balEl.textContent = '—';
+          noteEl.textContent = 'No credit record found.';
+          return;
+        }
+
+        var total = (status.balance || 0) + (status.topup_balance || 0);
+        var allowance = status.monthly_allowance || 0;
+        balEl.textContent = total;
+        balEl.style.color = total === 0 ? 'var(--red)' : 'var(--green)';
+
+        var pct = allowance > 0 ? Math.min(100, Math.round((total / allowance) * 100)) : 0;
+        barEl.style.width = pct + '%';
+        barEl.style.background = total === 0 ? 'var(--red)' : 'var(--green)';
+
+        var parts = [];
+        if (status.plan) parts.push(status.plan.charAt(0).toUpperCase() + status.plan.slice(1) + ' plan');
+        if (allowance) parts.push(allowance + ' credits/month');
+        if (status.reset_date) parts.push('Resets ' + status.reset_date);
+        noteEl.textContent = parts.join(' · ');
+
+        if (total === 0) {
+          var banner = document.getElementById('credits-out-banner');
+          if (!banner) {
+            banner = document.createElement('div');
+            banner.id = 'credits-out-banner';
+            banner.style.cssText = 'background:#FFF3F3;border:1.5px solid #FFCDD2;border-radius:8px;padding:12px 16px;font-size:.85rem;color:var(--red);font-weight:500;margin-bottom:16px;';
+            banner.textContent = 'You\'ve used all your credits. Upgrade to keep generating content.';
+            var card = document.getElementById('credits-card');
+            if (card) card.parentNode.insertBefore(banner, card);
+          }
+        }
+      }
+
+      function renderLog(entries) {
+        var listEl = document.getElementById('credits-log-list');
+        if (!listEl) return;
+        if (!entries || !entries.length) {
+          listEl.textContent = 'No usage yet.';
+          return;
+        }
+        var rows = entries.map(function(e) {
+          var d = new Date(e.triggered_at);
+          var date = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+          var time = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+          var agentLabel = AGENT_LABELS[e.agent] || e.agent;
+          return '<div style="display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--sand);">' +
+            '<div><span style="font-weight:600;color:var(--text);">' + agentLabel + '</span>' +
+            (e.label && e.label !== e.agent ? '<span style="color:var(--muted);margin-left:6px;font-size:.78rem;">' + e.label + '</span>' : '') +
+            '<div style="font-size:.75rem;color:var(--light);margin-top:2px;">' + date + ' ' + time + '</div></div>' +
+            '<div style="text-align:right;flex-shrink:0;margin-left:12px;">' +
+            '<span style="color:var(--red);font-weight:600;">−' + e.credits_used + '</span>' +
+            '<div style="font-size:.75rem;color:var(--light);">' + e.balance_after + ' left</div></div>' +
+            '</div>';
+        });
+        listEl.innerHTML = rows.join('');
+      }
+
+      function loadCredits() {
+        fetch(API + '/api/credits/status', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ slug: SLUG, session_token: SESSION_TOKEN }),
+        })
+        .then(function(r) { return r.json(); })
+        .then(function(d) { if (d.ok) renderCredits(d); })
+        .catch(function() {});
+
+        fetch(API + '/api/credits/log', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ slug: SLUG, session_token: SESSION_TOKEN }),
+        })
+        .then(function(r) { return r.json(); })
+        .then(function(d) { if (d.ok) renderLog(d.entries); })
+        .catch(function() {});
+      }
+
+      // Load immediately so it's ready when user navigates to Billing
+      loadCredits();
+
+      // Reload when user navigates to Billing page
+      var origSwitch = window.switchPortalPage;
+      window.switchPortalPage = function(page) {
+        origSwitch(page);
+        if (page === 'billing') loadCredits();
+      };
+    })();
 
     // ── Wire up Stripe buttons ─────────────────────────────────────
     var oauthBtn   = document.getElementById('stripe-oauth-btn');
@@ -2222,6 +2349,12 @@ Add music via Instagram or CapCut before posting.</textarea>
             status.className = 'content-status ok';
             status.textContent = '✓ On it — a new article will appear on your site in a few minutes.';
             document.getElementById('content-context').value = '';
+          } else if (json.out_of_credits) {
+            status.className = 'content-status err';
+            status.textContent = json.error || 'No credits remaining.';
+            btn.disabled = true;
+            btn.title = 'No credits remaining — go to Billing to top up.';
+            if (window.switchPortalPage) window.switchPortalPage('billing');
           } else {
             status.className = 'content-status err';
             status.textContent = json.error || 'Something went wrong. Please try again.';
@@ -2231,8 +2364,10 @@ Add music via Instagram or CapCut before posting.</textarea>
           status.textContent = 'Could not connect. Please try again.';
         }
 
-        btn.disabled = false;
-        btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> Generate article';
+        if (!btn.disabled) {
+          btn.disabled = false;
+          btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> Generate article';
+        }
       });
     })();
 
@@ -2296,6 +2431,65 @@ Add music via Instagram or CapCut before posting.</textarea>
 
         btn.disabled    = false;
         btn.textContent = 'Generate social assets';
+      });
+    });
+
+    // ── Social refine toggle ─────────────────────────────────────
+    document.querySelectorAll('.social-refine-toggle').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var idx   = btn.dataset.idx;
+        var dd    = document.getElementById('article-dd-' + idx);
+        var panel = document.getElementById('social-refine-panel-' + idx);
+        if (dd)    dd.classList.remove('open');
+        if (panel) panel.classList.toggle('open');
+      });
+    });
+
+    // ── Social refine submit ─────────────────────────────────────
+    document.querySelectorAll('.social-refine-submit').forEach(function(btn) {
+      btn.addEventListener('click', async function() {
+        var idx         = btn.dataset.idx;
+        var articleSlug = btn.dataset.slug;
+        var panel       = document.getElementById('social-refine-panel-' + idx);
+        var ta          = panel ? panel.querySelector('textarea') : null;
+        var status      = document.getElementById('social-refine-status-' + idx);
+        var instruction = ta ? ta.value.trim() : '';
+
+        if (!instruction) {
+          if (status) { status.className = 'content-status err'; status.textContent = 'Please describe what to change.'; }
+          return;
+        }
+
+        btn.disabled    = true;
+        btn.textContent = 'Sending…';
+
+        try {
+          var res  = await fetch(CONTENT_API + '/social', {
+            method:  'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body:    JSON.stringify({
+              slug:          SLUG,
+              session_token: SESSION_TOKEN,
+              article_slug:  articleSlug,
+              instruction:   instruction,
+            }),
+          });
+          var json = await res.json();
+          if (json.ok) {
+            if (status) { status.className = 'content-status ok'; status.textContent = '✓ Agent is updating — revised assets will appear in a few minutes.'; }
+            if (ta) ta.value = '';
+          } else if (json.out_of_credits) {
+            if (status) { status.className = 'content-status err'; status.textContent = json.error || 'No credits remaining.'; }
+            if (window.switchPortalPage) window.switchPortalPage('billing');
+          } else {
+            if (status) { status.className = 'content-status err'; status.textContent = json.error || 'Something went wrong.'; }
+          }
+        } catch (_) {
+          if (status) { status.className = 'content-status err'; status.textContent = 'Could not connect. Please try again.'; }
+        }
+
+        btn.disabled    = false;
+        btn.textContent = 'Send to agent →';
       });
     });
 
@@ -2384,6 +2578,9 @@ Add music via Instagram or CapCut before posting.</textarea>
               if (status) { status.className = 'content-status ok'; status.textContent = '✓ Agent is rewriting — updated text will appear in a few minutes.'; }
               if (ta) ta.value = '';
               BuildPoller.start();
+            } else if (json.out_of_credits) {
+              if (status) { status.className = 'content-status err'; status.textContent = json.error || 'No credits remaining.'; }
+              if (window.switchPortalPage) window.switchPortalPage('billing');
             } else {
               if (json.auth === false) { window.location.href = 'https://kypier.com/manage-login?slug=jo-austin'; return; }
               if (status) { status.className = 'content-status err'; status.textContent = json.error || 'Something went wrong.'; }
