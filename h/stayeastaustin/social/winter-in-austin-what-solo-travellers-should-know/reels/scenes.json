@@ -2,43 +2,43 @@
   {
     "scene": 1,
     "duration_seconds": 5,
-    "voiceover": "Austin in January might actually be better than Austin in June.",
+    "voiceover": "Austin in January might actually be better than Austin in July.",
     "on_screen_text": "Austin's secret season",
-    "visual_prompt": "Aerial drone shot gliding over a quiet, sun-lit Austin cityscape on a crisp winter morning with few people visible on the streets below."
+    "visual_prompt": "Aerial drone shot of downtown Austin skyline at golden hour in winter, warm light, nearly empty streets visible below."
   },
   {
     "scene": 2,
     "duration_seconds": 5,
-    "voiceover": "Lady Bird Lake at 8am in winter. Light jacket. Almost no one there.",
+    "voiceover": "Lady Bird Lake at 8am in winter. Light jacket. Almost no one around.",
     "on_screen_text": "Lady Bird Lake, 8am",
-    "visual_prompt": "Ground-level shot walking along a calm lakeside trail at golden hour morning light, bare trees reflected in still water, one or two distant joggers visible."
+    "visual_prompt": "Ground-level shot walking along Lady Bird Lake trail at soft morning light, calm water reflecting trees, one or two distant joggers."
   },
   {
     "scene": 3,
     "duration_seconds": 5,
-    "voiceover": "Franklin Barbecue line in January? Forty-five minutes, not three hours.",
-    "on_screen_text": "Franklin BBQ, shorter wait",
-    "visual_prompt": "Close-up slow pan over a tray of thick-cut brisket with smoke rising, a short line of relaxed people visible through a window behind it."
+    "voiceover": "Franklin Barbecue on a January weekday. Forty-five minutes, not three hours.",
+    "on_screen_text": "Franklin BBQ, no 3hr wait",
+    "visual_prompt": "Close-up of thick sliced brisket being lifted onto butcher paper at Franklin Barbecue, steam rising, short line of people visible in background."
   },
   {
     "scene": 4,
     "duration_seconds": 5,
-    "voiceover": "South Congress is still alive in winter. Same vibe, way fewer people.",
-    "on_screen_text": "SoCo, same energy",
-    "visual_prompt": "Handheld walk along a colorful South Congress Avenue sidewalk past boutique shop fronts and cafe patios with a relaxed, lightly populated street scene."
+    "voiceover": "South Congress is still fully alive. Same vibe, way fewer people.",
+    "on_screen_text": "SoCo without the crowds",
+    "visual_prompt": "Slow walk down South Congress Avenue past colorful storefronts and cafe patios on a bright cool winter afternoon, light foot traffic."
   },
   {
     "scene": 5,
     "duration_seconds": 5,
-    "voiceover": "Slow afternoons, good food, no waiting. This is the move.",
-    "on_screen_text": "Less crowds, full Austin",
-    "visual_prompt": "Montage-style quick cuts of a coffee cup on a sunny cafe table, a quiet bookshop interior, and a person strolling past a mural on a bright winter afternoon."
+    "voiceover": "Sixty degrees, sunny, and the whole city feels like it belongs to you.",
+    "on_screen_text": "60 degrees and wide open",
+    "visual_prompt": "Wide shot of a person sitting alone on a sunny patio with coffee, Austin street art mural visible behind them, relaxed and unhurried."
   },
   {
     "scene": 6,
     "duration_seconds": 5,
-    "voiceover": "Book directly at the link below and pay zero booking fees.",
-    "on_screen_text": "No fees, book direct",
-    "visual_prompt": "Clean close-up of a phone screen loading a hotel booking page with the Austin skyline softly blurred in the background, URL visible on screen."
+    "voiceover": "Book directly at stayeastaustin.com. No fees, no middleman.",
+    "on_screen_text": "stayeastaustin.com, no fees",
+    "visual_prompt": "Cozy hotel room interior with warm lighting and large window showing the Austin skyline, phone on bed displaying the booking website."
   }
 ]
