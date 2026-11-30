@@ -575,6 +575,25 @@ p  { color: var(--text-muted); line-height: 1.7; }
 /* ── v2 detail additions ──────────────────────────────────────── */
 .v2-standout-strip { display:flex; flex-wrap:wrap; gap:.5rem; padding:1rem 0 1.5rem; }
 .v2-standout-strip span { background:var(--primary); color:#fff; font-size:.8rem; font-weight:500; padding:5px 14px; border-radius:var(--radius-pill); }
+/* compact amenity grid */
+.amenity-list { display:grid; grid-template-columns:repeat(3,1fr); gap:.35rem .75rem; }
+.amenity-item { font-size:.875rem; padding:.2rem 0; display:flex; align-items:flex-start; gap:.4rem; line-height:1.4; }
+.amenity-item::before { content:'✓'; color:var(--primary); font-size:.7rem; flex-shrink:0; margin-top:.2rem; }
+
+/* policies section */
+.policies-checkinout { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--border); border:1px solid var(--border); border-radius:var(--radius-sm); overflow:hidden; margin-bottom:1.25rem; }
+.policies-checkinout__cell { background:var(--surface); padding:.875rem 1rem; }
+.policies-checkinout__label { font-size:.7rem; font-weight:600; color:var(--text-muted); text-transform:uppercase; letter-spacing:.06em; margin-bottom:.3rem; }
+.policies-checkinout__value { font-size:.9375rem; font-weight:600; }
+.policies-rules { padding-left:0; list-style:none; margin:.5rem 0 .25rem; }
+.policies-rules li { font-size:.875rem; padding:.25rem 0; border-bottom:1px solid var(--border); display:flex; gap:.5rem; }
+.policies-rules li::before { content:'•'; color:var(--primary); flex-shrink:0; }
+.policies-rules li:last-child { border-bottom:none; }
+.policy-block { margin-top:1.25rem; padding-top:1.25rem; border-top:1px solid var(--border); }
+.policy-block__label { font-size:.7rem; font-weight:600; color:var(--text-muted); text-transform:uppercase; letter-spacing:.06em; margin-bottom:.5rem; }
+.policy-block__text { font-size:.875rem; line-height:1.65; color:var(--text); }
+.special-note-block { background:rgba(232,166,32,.08); border-left:3px solid #E8A620; border-radius:0 var(--radius-sm) var(--radius-sm) 0; padding:.75rem 1rem; font-size:.875rem; line-height:1.65; }
+
 .v2-other-rooms-section { margin-top:2.5rem; padding-top:2rem; border-top:1px solid var(--border); }
 .v2-other-rooms-section h3 { font-family:var(--font-serif); margin-bottom:1.25rem; }
 .v2-other-rooms-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:1rem; }
@@ -638,7 +657,7 @@ p  { color: var(--text-muted); line-height: 1.7; }
     <div class="compare-card">
       <div class="compare-option compare-option--airbnb">
         <div class="compare-option__label">View on Airbnb</div>
-        <div class="compare-option__price">$52 <span>/ night + fees</span></div>
+        <div class="compare-option__price">$53 <span>/ night + fees</span></div>
         <ul class="compare-option__perks">
           <li>★ Verified reviews &amp; ratings</li>
           <li>Airbnb payment protection</li>
@@ -649,7 +668,7 @@ p  { color: var(--text-muted); line-height: 1.7; }
       <div class="compare-option compare-option--direct">
         <div class="compare-option__badge">Save $5/night</div>
         <div class="compare-option__label">Book directly with us</div>
-        <div class="compare-option__price">$47 <span>/ night, no fees</span></div>
+        <div class="compare-option__price">$48 <span>/ night, no fees</span></div>
         <ul class="compare-option__perks">
           <li>✓ No Airbnb service fee</li>
           <li>✓ Direct host communication</li>
@@ -744,19 +763,20 @@ p  { color: var(--text-muted); line-height: 1.7; }
 
         <!-- Reviews -->
 
-        <!-- House rules -->
-        <div>
-          <h2 class="mb-2">House rules</h2>
-          <ul class="rules-list">
-            <li>Up to 2 overnight guests</li>
-            <li>No pets</li>
-            <li>No smoking</li>
-            <li>Quiet hours</li>
-            <li>No parties or events</li>
-            <li>No commercial photography</li>
-          </ul>
-          
-          
+        <!-- Policies & Notes -->
+        <div id="policies">
+          <h2 class="mb-2">Policies &amp; notes</h2>
+
+
+          <div class="policy-block" style="border-top:none;margin-top:0;padding-top:0;">
+            <div class="policy-block__label">House rules</div>
+            <ul class="policies-rules">
+              <li>Up to 2 overnight guests</li><li>No pets</li><li>No smoking</li><li>Quiet hours</li><li>No parties or events</li><li>No commercial photography</li>
+            </ul>
+          </div>
+
+
+
         </div>
         <hr class="divider">
 
@@ -806,14 +826,14 @@ p  { color: var(--text-muted); line-height: 1.7; }
       <!-- Right: booking widget -->
       <aside id="booking" class="booking-widget"
         data-api="https://kypier.com/book"
-        data-rate="47"
-        data-airbnb-rate="52"
+        data-rate="48"
+        data-airbnb-rate="53"
         data-currency="usd"
         data-max-guests="2"
         data-title="Jo-Austin Room 1">
 
         <div class="booking-widget__header">
-          <div class="booking-widget__price">$47 <span>/ night</span></div>
+          <div class="booking-widget__price">$48 <span>/ night</span></div>
           <div class="booking-widget__save">Save ~12% vs Airbnb</div>
         </div>
 
@@ -1075,7 +1095,7 @@ p  { color: var(--text-muted); line-height: 1.7; }
     var SYM  = SYMS[CURRENCY] || CURRENCY.toUpperCase() + ' ';
 
     var checkIn, checkOut;
-    var BLOCKED = ["2026-12-30","2026-12-31","2027-05-27","2027-05-28","2027-05-29","2027-05-30","2027-05-31","2027-06-01","2027-06-02","2027-06-03","2027-06-04","2027-06-05","2027-06-06","2027-06-07","2027-06-08","2027-06-09","2027-06-10","2027-06-11","2027-06-12","2027-06-13","2027-06-14","2027-06-15","2027-06-16","2027-06-17","2027-06-18","2027-06-19","2027-06-20","2027-06-21","2027-06-22","2027-06-23","2027-06-24","2027-06-25","2027-06-26","2027-06-27","2027-06-28","2027-06-29","2027-06-30","2027-07-01","2027-07-02","2027-07-03","2027-07-04","2027-07-05","2027-07-06","2027-07-07","2027-07-08","2027-07-09","2027-07-10","2027-07-11","2027-07-12","2027-07-13","2027-07-14","2027-07-15","2027-07-16","2027-07-17","2027-07-18","2027-07-19","2027-07-20","2027-07-21","2027-07-22","2027-07-23","2027-07-24","2027-07-25","2027-07-26","2027-07-27","2027-07-28","2027-07-29","2027-07-30","2027-07-31","2027-08-01","2027-08-02","2027-08-03","2027-08-04","2027-08-05","2027-08-06","2027-08-07","2027-08-08","2027-08-09","2027-08-10","2027-08-11","2027-08-12","2027-08-13","2027-08-14","2027-08-15","2027-08-16","2027-08-17","2027-08-18","2027-08-19","2027-08-20","2027-08-21","2027-08-22","2027-08-23","2027-08-24","2027-08-25","2027-08-26","2027-08-27","2027-08-28","2027-08-29","2027-08-30","2027-08-31","2027-09-01","2027-09-02","2027-09-03","2027-09-04","2027-09-05","2027-09-06","2027-09-07","2027-09-08","2027-09-09","2027-09-10","2027-09-11","2027-09-12","2027-09-13","2027-09-14","2027-09-15","2027-09-16","2027-09-17","2027-09-18","2027-09-19","2027-09-20","2027-09-21","2027-09-22","2027-09-23","2027-09-24","2027-09-25","2027-09-26","2027-09-27","2027-09-28","2027-09-29","2027-09-30","2027-10-01","2027-10-02","2027-10-03","2027-10-04","2027-10-05","2027-10-06","2027-10-07","2027-10-08","2027-10-09","2027-10-10","2027-10-11","2027-10-12","2027-10-13","2027-10-14","2027-10-15","2027-10-16","2027-10-17","2027-10-18","2027-10-19","2027-10-20","2027-10-21","2027-10-22","2027-10-23","2027-10-24","2027-10-25","2027-10-26","2027-10-27","2027-10-28","2027-10-29","2027-10-30","2027-10-31","2027-11-01","2027-11-02","2027-11-03","2027-11-04","2027-11-05","2027-11-06","2027-11-07","2027-11-08","2027-11-09","2027-11-10","2027-11-11","2027-11-12","2027-11-13","2027-11-14","2027-11-15","2027-11-16","2027-11-17","2027-11-18","2027-11-19","2027-11-20","2027-11-21","2027-11-22","2027-11-23","2027-11-24","2027-11-25","2027-11-26","2027-11-27","2027-11-28"];
+    var BLOCKED = ["2026-12-30","2026-12-31","2027-05-29","2027-05-30","2027-05-31","2027-06-01","2027-06-02","2027-06-03","2027-06-04","2027-06-05","2027-06-06","2027-06-07","2027-06-08","2027-06-09","2027-06-10","2027-06-11","2027-06-12","2027-06-13","2027-06-14","2027-06-15","2027-06-16","2027-06-17","2027-06-18","2027-06-19","2027-06-20","2027-06-21","2027-06-22","2027-06-23","2027-06-24","2027-06-25","2027-06-26","2027-06-27","2027-06-28","2027-06-29","2027-06-30","2027-07-01","2027-07-02","2027-07-03","2027-07-04","2027-07-05","2027-07-06","2027-07-07","2027-07-08","2027-07-09","2027-07-10","2027-07-11","2027-07-12","2027-07-13","2027-07-14","2027-07-15","2027-07-16","2027-07-17","2027-07-18","2027-07-19","2027-07-20","2027-07-21","2027-07-22","2027-07-23","2027-07-24","2027-07-25","2027-07-26","2027-07-27","2027-07-28","2027-07-29","2027-07-30","2027-07-31","2027-08-01","2027-08-02","2027-08-03","2027-08-04","2027-08-05","2027-08-06","2027-08-07","2027-08-08","2027-08-09","2027-08-10","2027-08-11","2027-08-12","2027-08-13","2027-08-14","2027-08-15","2027-08-16","2027-08-17","2027-08-18","2027-08-19","2027-08-20","2027-08-21","2027-08-22","2027-08-23","2027-08-24","2027-08-25","2027-08-26","2027-08-27","2027-08-28","2027-08-29","2027-08-30","2027-08-31","2027-09-01","2027-09-02","2027-09-03","2027-09-04","2027-09-05","2027-09-06","2027-09-07","2027-09-08","2027-09-09","2027-09-10","2027-09-11","2027-09-12","2027-09-13","2027-09-14","2027-09-15","2027-09-16","2027-09-17","2027-09-18","2027-09-19","2027-09-20","2027-09-21","2027-09-22","2027-09-23","2027-09-24","2027-09-25","2027-09-26","2027-09-27","2027-09-28","2027-09-29","2027-09-30","2027-10-01","2027-10-02","2027-10-03","2027-10-04","2027-10-05","2027-10-06","2027-10-07","2027-10-08","2027-10-09","2027-10-10","2027-10-11","2027-10-12","2027-10-13","2027-10-14","2027-10-15","2027-10-16","2027-10-17","2027-10-18","2027-10-19","2027-10-20","2027-10-21","2027-10-22","2027-10-23","2027-10-24","2027-10-25","2027-10-26","2027-10-27","2027-10-28","2027-10-29","2027-10-30","2027-10-31","2027-11-01","2027-11-02","2027-11-03","2027-11-04","2027-11-05","2027-11-06","2027-11-07","2027-11-08","2027-11-09","2027-11-10","2027-11-11","2027-11-12","2027-11-13","2027-11-14","2027-11-15","2027-11-16","2027-11-17","2027-11-18","2027-11-19","2027-11-20","2027-11-21","2027-11-22","2027-11-23","2027-11-24","2027-11-25","2027-11-26","2027-11-27","2027-11-28","2027-11-29","2027-11-30"];
 
     // ── Flatpickr ─────────────────────────────────────────────────
     function firstBlockedAfter(date) {
