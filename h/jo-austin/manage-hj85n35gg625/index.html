@@ -1074,7 +1074,7 @@
     <!-- ── About You ── -->
     <div class="section-label">About You</div>
     <div class="card about-host-card">
-      <div class="card-section">
+      <div class="card-section" >
         <div class="card-section-label">Host bio</div>
         <p class="about-host-note">Shown below your name on each listing page.</p>
         <textarea id="about-host" maxlength="300"
@@ -1125,10 +1125,36 @@
       </div>
     </div>
 
+    <!-- ── Account ── -->
+    <div class="section-label">Account</div>
+    <div class="card">
+      <div class="card-section">
+        <div class="card-section-label">Admin email</div>
+        <p class="about-host-note">Your login email and where system notifications are sent.</p>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <input type="email" id="admin-email-input" value="" placeholder="you@example.com" style="flex:1;" autocomplete="off" />
+          <button type="button" class="save-btn" id="change-email-btn" style="white-space:nowrap;">Update email</button>
+        </div>
+        <span class="save-status" id="change-email-status" style="font-size:.8rem;"></span>
+      </div>
+    </div>
+
     <!-- ── Branding ── -->
     <div class="section-label">Branding</div>
     <div class="card">
       <div class="card-section">
+        <div class="card-section-label">Brand name &amp; tagline</div>
+        <label style="display:block;margin-bottom:8px;">
+          <span style="font-size:.875rem;font-weight:500;display:block;margin-bottom:4px;">Brand name</span>
+          <input type="text" id="branding-name" value="StayEastAustin" placeholder="Your brand name" maxlength="80" autocomplete="off" />
+        </label>
+        <label style="display:block;">
+          <span style="font-size:.875rem;font-weight:500;display:block;margin-bottom:4px;">Tagline <span class="hint">(shown below your brand in the nav)</span></span>
+          <input type="text" id="branding-tagline" value="" placeholder="e.g. Direct stays in Austin · No booking fees" maxlength="120" autocomplete="off" />
+        </label>
+      </div>
+
+      <div class="card-section" style="border-top:1px solid var(--border);margin-top:16px;padding-top:16px;">
         <div class="card-section-label">Site Theme</div>
         <div style="display:flex;flex-direction:column;gap:10px;margin-top:4px;">
           <label style="display:flex;align-items:center;gap:10px;cursor:pointer;">
@@ -2119,6 +2145,50 @@ Add music via Instagram or CapCut before posting.</textarea>
       });
     });
 
+    // ── About text refine ─────────────────────────────────────────
+    var aboutRefineToggle = document.getElementById('about-refine-toggle');
+    var aboutRefinePanel  = document.getElementById('about-refine-panel');
+    if (aboutRefineToggle && aboutRefinePanel) {
+      aboutRefineToggle.addEventListener('click', function() {
+        var open = aboutRefinePanel.classList.toggle('open');
+        aboutRefineToggle.textContent = open ? '✕ Close' : '✦ Refine';
+      });
+
+      var aboutRefineSubmit = document.getElementById('about-refine-submit');
+      if (aboutRefineSubmit) {
+        aboutRefineSubmit.addEventListener('click', async function() {
+          var ta     = document.getElementById('about-refine-input');
+          var status = document.getElementById('about-refine-status');
+          var instruction = (ta || {}).value?.trim() || '';
+          if (!instruction) {
+            if (status) { status.className = 'content-status err'; status.textContent = 'Tell the agent what to change first.'; }
+            return;
+          }
+          aboutRefineSubmit.disabled = true; aboutRefineSubmit.textContent = 'Sending…';
+          if (status) { status.className = 'content-status info'; status.textContent = 'Sending to agent…'; }
+
+          try {
+            var res  = await fetch(CONTENT_API + '/refine-about', {
+              method: 'POST', headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ slug: SLUG, session_token: SESSION_TOKEN, instruction }),
+            });
+            var json = await res.json();
+            if (json.ok) {
+              if (status) { status.className = 'content-status ok'; status.textContent = '✓ Agent is rewriting — updated text will appear in a few minutes.'; }
+              if (ta) ta.value = '';
+              BuildPoller.start();
+            } else {
+              if (json.auth === false) { window.location.href = 'https://kypier.com/manage-login?slug=jo-austin'; return; }
+              if (status) { status.className = 'content-status err'; status.textContent = json.error || 'Something went wrong.'; }
+            }
+          } catch(_) {
+            if (status) { status.className = 'content-status err'; status.textContent = 'Could not connect. Please try again.'; }
+          }
+          aboutRefineSubmit.disabled = false; aboutRefineSubmit.textContent = 'Send to agent →';
+        });
+      }
+    }
+
     // ── Reel script toggle ────────────────────────────────────────
     document.querySelectorAll('.reel-script-toggle').forEach(function(btn) {
       btn.addEventListener('click', function() {
@@ -2735,9 +2805,11 @@ Add music via Instagram or CapCut before posting.</textarea>
         btn.textContent = 'Saving…';
         if (status) status.textContent = '';
 
-        var selectedTheme   = (document.querySelector('input[name="site-theme"]:checked') || {}).value || 'coastal-slate';
+        var selectedTheme    = (document.querySelector('input[name="site-theme"]:checked') || {}).value || 'coastal-slate';
         var selectedTemplate = (document.querySelector('input[name="template_version"]:checked') || {}).value || 'v1';
         var logoUrl          = (document.getElementById('branding-logo-url') || {}).value?.trim() || '';
+        var brandName        = (document.getElementById('branding-name') || {}).value?.trim() || '';
+        var brandTagline     = (document.getElementById('branding-tagline') || {}).value?.trim() || '';
 
         try {
           var res  = await fetch(API, {
@@ -2750,6 +2822,8 @@ Add music via Instagram or CapCut before posting.</textarea>
               theme:            selectedTheme,
               template_version: selectedTemplate,
               logo_url:         logoUrl,
+              brand:            brandName,
+              tagline:          brandTagline,
             }),
           });
           var json = await res.json();
@@ -2767,6 +2841,47 @@ Add music via Instagram or CapCut before posting.</textarea>
           errBan.style.display = 'block';
           btn.disabled    = false;
           btn.textContent = 'Save branding';
+        }
+      });
+    }
+
+    // ── Admin email change ──────────────────────────────────────
+    var changeEmailBtn = document.getElementById('change-email-btn');
+    if (changeEmailBtn) {
+      changeEmailBtn.addEventListener('click', async function() {
+        var input  = document.getElementById('admin-email-input');
+        var status = document.getElementById('change-email-status');
+        var errBan = document.getElementById('error-banner');
+        var newEmail = (input || {}).value?.trim() || '';
+        errBan.style.display = 'none';
+        if (status) status.textContent = '';
+        if (!newEmail) { if (status) status.textContent = 'Enter a new email address.'; return; }
+
+        changeEmailBtn.disabled = true; changeEmailBtn.textContent = 'Sending…';
+        try {
+          var res  = await fetch(API, {
+            method:  'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              slug:          SLUG,
+              manage_token:  MANAGE_TOKEN,
+              session_token: SESSION_TOKEN,
+              listing_action: { type: 'request_email_change', new_email: newEmail },
+            }),
+          });
+          var json = await res.json();
+          if (!json.ok) {
+            if (json.auth === false) { window.location.href = 'https://kypier.com/manage-login?slug=jo-austin'; return; }
+            errBan.textContent = json.error || 'Something went wrong.';
+            errBan.style.display = 'block';
+          } else {
+            if (status) status.textContent = '✓ Check your current email to confirm.';
+          }
+        } catch(e) {
+          errBan.textContent = 'Could not connect. Please try again.';
+          errBan.style.display = 'block';
+        } finally {
+          changeEmailBtn.disabled = false; changeEmailBtn.textContent = 'Update email';
         }
       });
     }
