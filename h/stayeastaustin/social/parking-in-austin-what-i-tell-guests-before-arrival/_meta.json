@@ -1,0 +1,14 @@
+{
+  "article_slug": "parking-in-austin-what-i-tell-guests-before-arrival",
+  "host_slug": "stayeastaustin",
+  "generated_at": "2026-11-30T23:35:55.345Z",
+  "carousel": {
+    "status": "ready",
+    "slide_count": 6,
+    "image_model": "gemini-3.1-flash-image"
+  },
+  "reels": {
+    "status": "script_ready",
+    "generated_at": "2026-11-30T23:36:05.249Z"
+  }
+}
