@@ -58,7 +58,7 @@
 
     /* ── Page header ── */
     .page-header {
-      max-width: 760px;
+      max-width: 1060px;
       margin: 0 auto;
       padding: 36px 24px 24px;
     }
@@ -70,8 +70,86 @@
     }
     .page-header p { font-size: .9rem; color: var(--muted); }
 
-    /* ── Main layout ── */
-    .main { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    /* ── Portal shell: sidebar + content ── */
+    .portal-shell {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 24px 100px;
+      display: flex;
+      align-items: flex-start;
+      gap: 32px;
+    }
+
+    /* ── Left nav ── */
+    .portal-sidenav {
+      width: 188px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 72px;
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .sidenav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 16px;
+      font-size: .875rem;
+      font-weight: 500;
+      color: var(--muted);
+      cursor: pointer;
+      border-left: 3px solid transparent;
+      transition: background .12s, color .12s, border-color .12s;
+      text-decoration: none;
+      user-select: none;
+    }
+    .sidenav-item:hover { background: var(--cream); color: var(--text); }
+    .sidenav-item.active { background: var(--cream); color: var(--green); font-weight: 600; border-left-color: var(--green); }
+    .sidenav-item .nav-icon { font-size: 1rem; opacity: .7; flex-shrink: 0; }
+    .sidenav-divider { height: 1px; background: var(--sand); margin: 4px 0; }
+
+    /* ── Main content ── */
+    .main { flex: 1; min-width: 0; }
+
+    /* ── Mobile nav tabs (replaces sidenav below 768px) ── */
+    .portal-mobnav {
+      display: none;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      gap: 4px;
+      padding: 0 24px 12px;
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+    .portal-mobnav::-webkit-scrollbar { display: none; }
+    .mobnav-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 20px;
+      font-size: .82rem;
+      font-weight: 500;
+      color: var(--muted);
+      background: #fff;
+      border: 1.5px solid var(--sand);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background .12s, color .12s, border-color .12s;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .mobnav-item:hover, .mobnav-item.active { background: var(--green); color: #fff; border-color: var(--green); }
+
+    @media (max-width: 768px) {
+      .portal-shell { flex-direction: column; gap: 0; padding: 0 0 100px; }
+      .portal-sidenav { display: none; }
+      .portal-mobnav { display: flex; }
+      .main { padding: 0 16px; }
+    }
 
     /* ── Section label ── */
     .section-label {
@@ -667,12 +745,53 @@
     <p>Manage your direct booking site</p>
   </div>
 
-  <div class="main">
+  <!-- ── Mobile nav tabs ── -->
+  <nav class="portal-mobnav" id="portal-mobnav">
+    <a class="mobnav-item active" href="#sec-listings" data-section="listings">🏠 Listings</a>
+    <a class="mobnav-item" href="#sec-about" data-section="content">✍️ Content</a>
+    <a class="mobnav-item" href="#sec-branding" data-section="branding">🎨 Branding</a>
+    <a class="mobnav-item" href="#sec-account" data-section="account">👤 Account</a>
+    <a class="mobnav-item" href="#sec-payments" data-section="payments">💰 Payments</a>
+    <a class="mobnav-item" href="#sec-billing" data-section="billing">📊 Billing</a>
+  </nav>
+
+  <!-- ── Portal shell ── -->
+  <div class="portal-shell">
+
+    <!-- ── Left nav ── -->
+    <nav class="portal-sidenav" id="portal-sidenav">
+      <a class="sidenav-item active" href="#sec-listings" data-section="listings">
+        <span class="nav-icon">🏠</span> Listings
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-about" data-section="content">
+        <span class="nav-icon">✍️</span> Content
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-branding" data-section="branding">
+        <span class="nav-icon">🎨</span> Branding
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-account" data-section="account">
+        <span class="nav-icon">👤</span> Account
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-payments" data-section="payments">
+        <span class="nav-icon">💰</span> Payments
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-billing" data-section="billing">
+        <span class="nav-icon">📊</span> Billing
+      </a>
+    </nav>
+
+    <!-- ── Main content ── -->
+    <div class="main">
 
     <div class="error-banner" id="error-banner"></div>
 
     <!-- ── Your Listings ── -->
-    <div class="section-label">Your Listings</div>
+    <div class="section-label" id="sec-listings">Your Listings</div>
 
     <div class="card" id="listing-card">
 
@@ -721,7 +840,7 @@
             <div>
               <label>Nightly rate <span class="hint">direct booking</span></label>
               <input type="number" class="listing-rate" data-id="1280710848136631636"
-                value="53" min="1" placeholder="e.g. 8500" />
+                value="51" min="1" placeholder="e.g. 8500" />
             </div>
             <div>
               <label>Currency</label>
@@ -729,6 +848,7 @@
                 <option value="usd" selected>USD ($)</option>
                 <option value="gbp" >GBP (£)</option>
                 <option value="eur" >EUR (€)</option>
+                <option value="kes" >KES (KSh)</option>
               </select>
             </div>
           </div>
@@ -776,7 +896,7 @@ The remaining amount is to be paid 3 day(s) before arrival.</textarea>
           <div class="ical-feeds-list">
           <div class="ical-feed-row" data-url="https:&#x2F;&#x2F;www.airbnb.com&#x2F;calendar&#x2F;ical&#x2F;1280710848136631636.ics?t&#x3D;398ca224dcf54242b4de4d14b89fee8f">
             <span class="ical-feed-label">Calendar</span>
-            <span class="ical-feed-status">✓ Synced 4h ago</span>
+            <span class="ical-feed-status">✓ Synced 3h ago</span>
             
             <button class="btn-ghost ical-remove-btn" data-listing-id="1280710848136631636" data-url="https:&#x2F;&#x2F;www.airbnb.com&#x2F;calendar&#x2F;ical&#x2F;1280710848136631636.ics?t&#x3D;398ca224dcf54242b4de4d14b89fee8f" style="font-size:.75rem;">Remove</button>
           </div>
@@ -821,6 +941,7 @@ The remaining amount is to be paid 3 day(s) before arrival.</textarea>
                 <option value="usd" selected>USD ($)</option>
                 <option value="gbp" >GBP (£)</option>
                 <option value="eur" >EUR (€)</option>
+                <option value="kes" >KES (KSh)</option>
               </select>
             </div>
           </div>
@@ -904,6 +1025,7 @@ The remaining amount is to be paid 3 day(s) before arrival.</textarea>
                 <option value="usd" selected>USD ($)</option>
                 <option value="gbp" >GBP (£)</option>
                 <option value="eur" >EUR (€)</option>
+                <option value="kes" >KES (KSh)</option>
               </select>
             </div>
           </div>
@@ -951,7 +1073,7 @@ The remaining amount is to be paid 3 day(s) before arrival.</textarea>
           <div class="ical-feeds-list">
           <div class="ical-feed-row" data-url="https:&#x2F;&#x2F;www.airbnb.com&#x2F;calendar&#x2F;ical&#x2F;1280718313866356892.ics?t&#x3D;075a5a432ead4952832fbd7cb3c96751">
             <span class="ical-feed-label">Calendar</span>
-            <span class="ical-feed-status">✓ Synced 4h ago</span>
+            <span class="ical-feed-status">✓ Synced 3h ago</span>
             
             <button class="btn-ghost ical-remove-btn" data-listing-id="1280718313866356892" data-url="https:&#x2F;&#x2F;www.airbnb.com&#x2F;calendar&#x2F;ical&#x2F;1280718313866356892.ics?t&#x3D;075a5a432ead4952832fbd7cb3c96751" style="font-size:.75rem;">Remove</button>
           </div>
@@ -996,6 +1118,7 @@ The remaining amount is to be paid 3 day(s) before arrival.</textarea>
                 <option value="usd" selected>USD ($)</option>
                 <option value="gbp" >GBP (£)</option>
                 <option value="eur" >EUR (€)</option>
+                <option value="kes" >KES (KSh)</option>
               </select>
             </div>
           </div>
@@ -1076,19 +1199,19 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
     </div>
 
     <!-- ── About You ── -->
-    <div class="section-label">About You</div>
+    <div class="section-label" id="sec-about">About You</div>
     <div class="card about-host-card">
       <div class="card-section" >
         <div class="card-section-label">Host bio</div>
         <p class="about-host-note">Shown below your name on each listing page.</p>
         <textarea id="about-host" maxlength="300"
-          placeholder="Tell guests a bit about yourself as a host…"></textarea>
+          placeholder="Tell guests a bit about yourself as a host…">Jo is a design enthusiast and oves travelling, discovering new experiences</textarea>
         <div class="char-count" id="about-host-count">0/300</div>
       </div>
     </div>
 
     <!-- ── Contact Methods ── -->
-    <div class="section-label">Contact Methods</div>
+    <div class="section-label" id="sec-contact">Contact Methods</div>
     <div class="card">
       <div class="card-section">
         <div class="card-section-label">How guests reach you</div>
@@ -1130,7 +1253,7 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
     </div>
 
     <!-- ── Account ── -->
-    <div class="section-label">Account</div>
+    <div class="section-label" id="sec-account">Account</div>
     <div class="card">
       <div class="card-section">
         <div class="card-section-label">Admin email</div>
@@ -1144,7 +1267,7 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
     </div>
 
     <!-- ── Branding ── -->
-    <div class="section-label">Branding</div>
+    <div class="section-label" id="sec-branding">Branding</div>
     <div class="card">
       <div class="card-section">
         <div class="card-section-label">Brand name &amp; tagline</div>
@@ -1221,7 +1344,7 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
     </div>
 
     <!-- ── Custom Domain ── -->
-    <div class="section-label">Your Domain</div>
+    <div class="section-label" id="sec-domain">Your Domain</div>
     <div class="card">
       <div class="card-section">
         <div class="card-section-label">Connect a custom domain</div>
@@ -1265,7 +1388,7 @@ The remaining amount is to be paid 7 day(s) before arrival.</textarea>
     </div>
 
     <!-- ── Content Management ── -->
-    <div class="section-label">Local Guide</div>
+    <div class="section-label" id="sec-guide">Local Guide</div>
 
     <!-- Generate new article -->
     <div class="generate-card">
@@ -1560,7 +1683,7 @@ Add music via Instagram or CapCut before posting.</textarea>
     </div>
 
     <!-- ── Payments ── -->
-    <div class="section-label">Payments</div>
+    <div class="section-label" id="sec-payments">Payments</div>
     <div class="card" id="payments-section">
       <div class="card-section">
 
@@ -1572,6 +1695,37 @@ Add music via Instagram or CapCut before posting.</textarea>
       </div>
     </div>
 
+    <!-- ── Billing (Kypier subscription + credits) ── -->
+    <div class="section-label" id="sec-billing">Billing</div>
+
+    <!-- Usage credits card -->
+    <div class="card" id="credits-card">
+      <div class="card-section">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+          <div>
+            <div class="card-section-label" style="margin-bottom:2px;">Usage credits</div>
+            <p style="font-size:.8rem;color:var(--muted);">Each agentic workflow run deducts credits from your balance.</p>
+          </div>
+          <div style="text-align:right;flex-shrink:0;margin-left:16px;">
+            <div id="credits-balance" style="font-size:2rem;font-weight:700;color:var(--green);line-height:1;">—</div>
+            <div style="font-size:.72rem;color:var(--muted);margin-top:2px;">credits remaining</div>
+          </div>
+        </div>
+        <div style="background:var(--sand);border-radius:8px;height:6px;overflow:hidden;margin-bottom:10px;">
+          <div id="credits-bar" style="height:100%;background:var(--green);border-radius:8px;width:0%;transition:width .4s;"></div>
+        </div>
+        <p id="credits-reset-note" style="font-size:.78rem;color:var(--muted);"></p>
+      </div>
+      <div class="card-section" id="credits-log-section">
+        <div class="card-section-label">Recent usage</div>
+        <div id="credits-log-list" style="font-size:.82rem;color:var(--muted);">Loading…</div>
+      </div>
+      <div class="card-section" style="text-align:center;padding:20px 24px;">
+        <div class="ads-badge">Coming soon</div>
+        <p style="font-size:.82rem;color:var(--muted);margin-top:6px;line-height:1.5;">Top-up packs and subscription plan upgrades will be available here.</p>
+      </div>
+    </div>
+
     <!-- ── Ads placeholder ── -->
     <div class="section-label">Services</div>
     <div class="ads-placeholder">
@@ -1580,7 +1734,9 @@ Add music via Instagram or CapCut before posting.</textarea>
       <p>Cleaning, linen turnover, maintenance, photography and more.<br>We'll recommend trusted vendors in your city.</p>
     </div>
 
-  </div><!-- /main -->
+    </div><!-- /main -->
+
+  </div><!-- /portal-shell -->
 
   <!-- ── Footer links ── -->
   <div class="manage-footer">
@@ -1597,6 +1753,53 @@ Add music via Instagram or CapCut before posting.</textarea>
   <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
   <script>
   (function () {
+
+    // ── Sidenav / mobnav active state ──────────────────────────────
+    (function() {
+      var sectionIds = ['sec-listings','sec-about','sec-contact','sec-branding','sec-domain','sec-guide','sec-billing','sec-payments'];
+      var sectionToNav = {
+        'sec-listings': 'listings',
+        'sec-about':    'content',
+        'sec-contact':  'content',
+        'sec-branding': 'branding',
+        'sec-domain':   'branding',
+        'sec-guide':    'content',
+        'sec-billing':  'billing',
+        'sec-payments': 'payments',
+      };
+
+      function setActive(section) {
+        document.querySelectorAll('.sidenav-item, .mobnav-item').forEach(function(el) {
+          el.classList.toggle('active', el.dataset.section === section);
+        });
+      }
+
+      // Scroll spy
+      var io = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) {
+          if (e.isIntersecting) setActive(sectionToNav[e.target.id] || 'listings');
+        });
+      }, { rootMargin: '-20% 0px -70% 0px' });
+
+      sectionIds.forEach(function(id) {
+        var el = document.getElementById(id);
+        if (el) io.observe(el);
+      });
+
+      // Click: smooth scroll + active
+      document.querySelectorAll('.sidenav-item, .mobnav-item').forEach(function(el) {
+        el.addEventListener('click', function(ev) {
+          var href = el.getAttribute('href');
+          if (!href || href[0] !== '#') return;
+          var target = document.getElementById(href.slice(1));
+          if (target) {
+            ev.preventDefault();
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            setActive(el.dataset.section);
+          }
+        });
+      });
+    })();
 
     // ── Read session from magic link redirect ──────────────────────
     (function() {
