@@ -797,45 +797,6 @@ p  { color: var(--text-muted); line-height: 1.7; }
         <hr class="divider">
 
         <!-- Other rooms you might like -->
-        <div class="v2-other-rooms-section">
-          <h3>Other rooms you might like</h3>
-          <div class="v2-other-rooms-grid" id="other-rooms-list"></div>
-        </div>
-        <script>window.OTHER_ROOMS = [{"id":"1746581391670464534","room_name":"Nairobi Studio","room_type_label":"Studio","nightly_rate":60,"currency_symbol":"$","bedrooms":1,"beds":1,"bathrooms":1.5,"max_guests":2,"standout_amenities":["Private entrance","Kitchen","In-unit laundry"],"detail_path":"1746581391670464534.html","photo_url":"https://a0.muscache.com/im/pictures/hosting/Hosting-1746581391670464534/original/b9f3777b-ed5e-4689-95d4-0b48b523f40e.jpeg"},{"id":"1416802195536598855","room_name":"2-Bedroom Apartment","room_type_label":"Apartment","nightly_rate":60,"currency_symbol":"$","bedrooms":2,"beds":2,"bathrooms":1,"max_guests":3,"standout_amenities":["Private entrance","Kitchen","In-unit laundry"],"detail_path":"1416802195536598855.html","photo_url":"https://a0.muscache.com/im/pictures/hosting/Hosting-1416802195536598855/original/8e788e41-4e9b-47e8-9ab0-ba057d071b88.jpeg"}];</script>
-        <script>
-        (function () {
-          var rooms = window.OTHER_ROOMS || [];
-          var container = document.getElementById('other-rooms-list');
-          if (!container) return;
-          rooms.forEach(function (r) {
-            var card = document.createElement('a');
-            card.className = 'v2-mini-card';
-            card.href = r.detail_path || '#';
-            var specs = [
-              r.bedrooms ? r.bedrooms + ' bed' + (r.bedrooms !== 1 ? 's' : '') : null,
-              r.bathrooms ? r.bathrooms + ' bath' : null,
-              r.max_guests ? r.max_guests + ' guests' : null,
-            ].filter(Boolean).join(' · ');
-            var amenityHtml = '';
-            if (r.standout_amenities && r.standout_amenities.length) {
-              amenityHtml = '<div class="v2-mini-card__specs" style="margin-top:.25rem;font-size:.7rem;">' +
-                r.standout_amenities.slice(0,3).join(' · ') + '</div>';
-            }
-            card.innerHTML =
-              '<img src="' + (r.photo_url || '') + '" alt="' + esc(r.room_name) + '" loading="lazy">' +
-              '<div class="v2-mini-card__body">' +
-                '<div class="v2-mini-card__name">' + esc(r.room_name) + '</div>' +
-                '<div class="v2-mini-card__specs">' + esc(specs) + '</div>' +
-                amenityHtml +
-                (r.nightly_rate ? '<div class="v2-mini-card__rate">' + (r.currency_symbol || '$') + r.nightly_rate + '/night</div>' : '') +
-              '</div>';
-            container.appendChild(card);
-          });
-          function esc(s) {
-            return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-          }
-        })();
-        </script>
 
       </div><!-- /detail-content -->
 

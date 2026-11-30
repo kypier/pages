@@ -680,9 +680,7 @@
       <div class="listing-selector-bar">
         <img class="listing-sel-thumb" id="listing-sel-thumb" src="" alt="" />
         <select id="listing-selector">
-          <option value="1746581391670464534" data-photo="https:&#x2F;&#x2F;a0.muscache.com&#x2F;im&#x2F;pictures&#x2F;hosting&#x2F;Hosting-1746581391670464534&#x2F;original&#x2F;b9f3777b-ed5e-4689-95d4-0b48b523f40e.jpeg" data-airbnb="https:&#x2F;&#x2F;www.airbnb.com&#x2F;rooms&#x2F;1746581391670464534" data-can-remove="1">1 Bedroom near Aga khan, skyway by Alif Parklands</option>
-          <option value="1616722645520484811" data-photo="https:&#x2F;&#x2F;a0.muscache.com&#x2F;im&#x2F;pictures&#x2F;hosting&#x2F;Hosting-1616722645520484811&#x2F;original&#x2F;f4525905-cafb-46d0-bc95-6ab3d7d05e91.jpeg" data-airbnb="https:&#x2F;&#x2F;www.airbnb.com&#x2F;rooms&#x2F;1616722645520484811" data-can-remove="1">One bedroom Kindaruma Kilimani, near yaya centre</option>
-          <option value="1416802195536598855" data-photo="https:&#x2F;&#x2F;a0.muscache.com&#x2F;im&#x2F;pictures&#x2F;hosting&#x2F;Hosting-1416802195536598855&#x2F;original&#x2F;8e788e41-4e9b-47e8-9ab0-ba057d071b88.jpeg" data-airbnb="https:&#x2F;&#x2F;www.airbnb.com&#x2F;rooms&#x2F;1416802195536598855" data-can-remove="1">One bedroom near Yaya centre,Kindaruma homes</option>
+          <option value="1616722645520484811" data-photo="https:&#x2F;&#x2F;a0.muscache.com&#x2F;im&#x2F;pictures&#x2F;hosting&#x2F;Hosting-1616722645520484811&#x2F;original&#x2F;f4525905-cafb-46d0-bc95-6ab3d7d05e91.jpeg" data-airbnb="https:&#x2F;&#x2F;www.airbnb.com&#x2F;rooms&#x2F;1616722645520484811" >One bedroom Kindaruma Kilimani, near yaya centre</option>
         </select>
         <div style="display:flex;gap:8px;align-items:center;flex-shrink:0;">
           <a id="listing-airbnb-link" class="listing-airbnb-link" href="#" target="_blank" rel="noopener">Airbnb ↗</a>
@@ -691,102 +689,12 @@
       </div>
 
       <!-- Undo bars (per listing) -->
-      <div class="undo-bar" id="undo-1746581391670464534">
-        <span>Listing removed — undo?</span>
-        <button class="undo-btn" data-id="1746581391670464534">Undo</button>
-      </div>
       <div class="undo-bar" id="undo-1616722645520484811">
         <span>Listing removed — undo?</span>
         <button class="undo-btn" data-id="1616722645520484811">Undo</button>
       </div>
-      <div class="undo-bar" id="undo-1416802195536598855">
-        <span>Listing removed — undo?</span>
-        <button class="undo-btn" data-id="1416802195536598855">Undo</button>
-      </div>
 
       <!-- Panels (one per listing, shown/hidden by JS) -->
-      <div class="listing-section"
-           id="listing-panel-1746581391670464534"
-           data-id="1746581391670464534"
-           style="display:none;">
-
-        <div class="card-section">
-          <div class="card-section-label">Pricing</div>
-          <div class="rate-row">
-            <div>
-              <label>Nightly rate <span class="hint">direct booking</span></label>
-              <input type="number" class="listing-rate" data-id="1746581391670464534"
-                value="60" min="1" placeholder="e.g. 8500" />
-            </div>
-            <div>
-              <label>Currency</label>
-              <select class="listing-currency" data-id="1746581391670464534">
-                <option value="usd" selected>USD ($)</option>
-                <option value="gbp" >GBP (£)</option>
-                <option value="eur" >EUR (€)</option>
-              </select>
-            </div>
-          </div>
-        </div>
-
-        <div class="card-section">
-          <div class="card-section-label">Availability</div>
-          <label>Block unavailable dates <span class="hint">click to toggle</span></label>
-          <input type="text" class="date-picker" data-id="1746581391670464534"
-            data-blocked="[]" data-ical-blocked="[]" placeholder="Click to select dates…" readonly />
-        </div>
-
-        <div class="card-section">
-          <div class="card-section-label">Pricing</div>
-          <div>
-            <label>Bed size <span class="hint">shown in room comparison (e.g. 1 King · 1 Twin)</span></label>
-            <input type="text" class="listing-bed-size" data-id="1746581391670464534"
-              value="" placeholder="e.g. 1 King bed" maxlength="80" />
-          </div>
-        </div>
-
-        <div class="card-section">
-          <div class="card-section-label">About this listing</div>
-          <textarea class="listing-about" data-id="1746581391670464534" maxlength="600"
-            placeholder="Describe this listing for your guests… (if left blank, your Airbnb description is used)"></textarea>
-          <div class="char-count" id="about-count-1746581391670464534">0/600</div>
-        </div>
-
-        <div class="card-section">
-          <div class="card-section-label">Policies &amp; notes</div>
-          <label>Cancellation policy</label>
-          <textarea class="listing-cancellation" data-id="1746581391670464534" maxlength="400"
-            placeholder="e.g. 100% refund if cancelled 7+ days before check-in, no refund after."></textarea>
-          <label style="margin-top:12px;">Special note <span class="hint">shown to guests on listing page</span></label>
-          <textarea class="listing-special-note" data-id="1746581391670464534" maxlength="300"
-            placeholder="Anything guests should know that isn't covered above…"></textarea>
-        </div>
-
-        <!-- ── Calendar sync ── -->
-        <div class="card-section ical-section">
-          <div class="card-section-label">Calendar sync</div>
-
-
-          <div class="ical-add-row">
-            <input type="url" class="ical-url-input" placeholder="Paste Airbnb / VRBO iCal URL…" style="font-size:.82rem;" />
-            <button class="btn-ghost ical-add-btn" data-listing-id="1746581391670464534" style="white-space:nowrap;">+ Add feed</button>
-          </div>
-          <div class="content-status ical-add-status" style="font-size:.8rem;margin-top:6px;"></div>
-
-          <div class="ical-outbound">
-            <div class="ical-section-label" style="margin-top:14px;">Your outbound calendar</div>
-            <div class="ical-outbound-url" id="ical-url-1746581391670464534">https://directbooking.kypier.com/h/cozy-homes-interiors/listing/1746581391670464534.ics</div>
-            <button class="btn-ghost ical-copy-btn" data-listing-id="1746581391670464534" style="margin-top:6px;font-size:.8rem;">Copy link</button>
-            <p style="font-size:.75rem;color:var(--muted);margin-top:6px;line-height:1.5;">Import this URL into Airbnb, VRBO, or Booking.com to keep them in sync. Updates every time a date is blocked.</p>
-          </div>
-
-          <div class="ical-sync-footer">
-            <span>Syncs every 6 hours</span>
-            <button class="btn-ghost ical-sync-now-btn" style="font-size:.78rem;">Sync now</button>
-            <span class="ical-sync-status" style="color:var(--green);"></span>
-          </div>
-        </div>
-      </div>
       <div class="listing-section"
            id="listing-panel-1616722645520484811"
            data-id="1616722645520484811"
@@ -859,88 +767,6 @@
             <div class="ical-section-label" style="margin-top:14px;">Your outbound calendar</div>
             <div class="ical-outbound-url" id="ical-url-1616722645520484811">https://directbooking.kypier.com/h/cozy-homes-interiors/listing/1616722645520484811.ics</div>
             <button class="btn-ghost ical-copy-btn" data-listing-id="1616722645520484811" style="margin-top:6px;font-size:.8rem;">Copy link</button>
-            <p style="font-size:.75rem;color:var(--muted);margin-top:6px;line-height:1.5;">Import this URL into Airbnb, VRBO, or Booking.com to keep them in sync. Updates every time a date is blocked.</p>
-          </div>
-
-          <div class="ical-sync-footer">
-            <span>Syncs every 6 hours</span>
-            <button class="btn-ghost ical-sync-now-btn" style="font-size:.78rem;">Sync now</button>
-            <span class="ical-sync-status" style="color:var(--green);"></span>
-          </div>
-        </div>
-      </div>
-      <div class="listing-section"
-           id="listing-panel-1416802195536598855"
-           data-id="1416802195536598855"
-           style="display:none;">
-
-        <div class="card-section">
-          <div class="card-section-label">Pricing</div>
-          <div class="rate-row">
-            <div>
-              <label>Nightly rate <span class="hint">direct booking</span></label>
-              <input type="number" class="listing-rate" data-id="1416802195536598855"
-                value="60" min="1" placeholder="e.g. 8500" />
-            </div>
-            <div>
-              <label>Currency</label>
-              <select class="listing-currency" data-id="1416802195536598855">
-                <option value="usd" selected>USD ($)</option>
-                <option value="gbp" >GBP (£)</option>
-                <option value="eur" >EUR (€)</option>
-              </select>
-            </div>
-          </div>
-        </div>
-
-        <div class="card-section">
-          <div class="card-section-label">Availability</div>
-          <label>Block unavailable dates <span class="hint">click to toggle</span></label>
-          <input type="text" class="date-picker" data-id="1416802195536598855"
-            data-blocked="[]" data-ical-blocked="[]" placeholder="Click to select dates…" readonly />
-        </div>
-
-        <div class="card-section">
-          <div class="card-section-label">Pricing</div>
-          <div>
-            <label>Bed size <span class="hint">shown in room comparison (e.g. 1 King · 1 Twin)</span></label>
-            <input type="text" class="listing-bed-size" data-id="1416802195536598855"
-              value="" placeholder="e.g. 1 King bed" maxlength="80" />
-          </div>
-        </div>
-
-        <div class="card-section">
-          <div class="card-section-label">About this listing</div>
-          <textarea class="listing-about" data-id="1416802195536598855" maxlength="600"
-            placeholder="Describe this listing for your guests… (if left blank, your Airbnb description is used)"></textarea>
-          <div class="char-count" id="about-count-1416802195536598855">0/600</div>
-        </div>
-
-        <div class="card-section">
-          <div class="card-section-label">Policies &amp; notes</div>
-          <label>Cancellation policy</label>
-          <textarea class="listing-cancellation" data-id="1416802195536598855" maxlength="400"
-            placeholder="e.g. 100% refund if cancelled 7+ days before check-in, no refund after."></textarea>
-          <label style="margin-top:12px;">Special note <span class="hint">shown to guests on listing page</span></label>
-          <textarea class="listing-special-note" data-id="1416802195536598855" maxlength="300"
-            placeholder="Anything guests should know that isn't covered above…"></textarea>
-        </div>
-
-        <!-- ── Calendar sync ── -->
-        <div class="card-section ical-section">
-          <div class="card-section-label">Calendar sync</div>
-
-
-          <div class="ical-add-row">
-            <input type="url" class="ical-url-input" placeholder="Paste Airbnb / VRBO iCal URL…" style="font-size:.82rem;" />
-            <button class="btn-ghost ical-add-btn" data-listing-id="1416802195536598855" style="white-space:nowrap;">+ Add feed</button>
-          </div>
-          <div class="content-status ical-add-status" style="font-size:.8rem;margin-top:6px;"></div>
-
-          <div class="ical-outbound">
-            <div class="ical-section-label" style="margin-top:14px;">Your outbound calendar</div>
-            <div class="ical-outbound-url" id="ical-url-1416802195536598855">https://directbooking.kypier.com/h/cozy-homes-interiors/listing/1416802195536598855.ics</div>
-            <button class="btn-ghost ical-copy-btn" data-listing-id="1416802195536598855" style="margin-top:6px;font-size:.8rem;">Copy link</button>
             <p style="font-size:.75rem;color:var(--muted);margin-top:6px;line-height:1.5;">Import this URL into Airbnb, VRBO, or Booking.com to keep them in sync. Updates every time a date is blocked.</p>
           </div>
 
