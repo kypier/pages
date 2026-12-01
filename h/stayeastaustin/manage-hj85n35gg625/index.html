@@ -753,6 +753,7 @@
     <a class="mobnav-item" href="#sec-about" data-section="content">✍️ Content</a>
     <a class="mobnav-item" href="#sec-branding" data-section="branding">🎨 Branding</a>
     <a class="mobnav-item" href="#sec-account" data-section="account">👤 Account</a>
+    <a class="mobnav-item" href="#sec-analytics" data-section="analytics">📈 Analytics</a>
     <a class="mobnav-item" href="#sec-payments" data-section="payments">💰 Payments</a>
     <a class="mobnav-item" href="#sec-billing" data-section="billing">📊 Billing</a>
   </nav>
@@ -776,6 +777,10 @@
       <div class="sidenav-divider"></div>
       <a class="sidenav-item" href="#sec-account" data-section="account">
         <span class="nav-icon">👤</span> Account
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-analytics" data-section="analytics">
+        <span class="nav-icon">📈</span> Analytics
       </a>
       <div class="sidenav-divider"></div>
       <a class="sidenav-item" href="#sec-payments" data-section="payments">
@@ -2113,6 +2118,35 @@ Add music via Instagram or CapCut before posting.</textarea>
     </div>
 
     </div><!-- /page content guide -->
+
+    <!-- PAGE: analytics -->
+    <div class="portal-page" data-page="analytics" style="display:none">
+
+    <div class="section-label" id="sec-analytics">Analytics</div>
+
+    <!-- GA4 tag card -->
+    <div class="card">
+      <div class="card-section">
+        <div class="card-section-label">Your Google Analytics 4 ID</div>
+        <p class="about-host-note" style="margin-bottom:12px;">Paste your GA4 Measurement ID to track your site in your own Google Analytics account. <a href="https://support.google.com/analytics/answer/9304153" target="_blank" rel="noopener" style="color:var(--green);">How to find it →</a></p>
+
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+          <input id="ga4-id-input" type="text" placeholder="G-XXXXXXXXXX"
+            value=""
+            style="flex:1;min-width:180px;padding:9px 12px;border:1.5px solid var(--sand);border-radius:8px;font-size:.9rem;font-family:monospace;background:#fff;color:var(--text);" />
+          <button id="save-ga4-btn" class="btn-primary" style="white-space:nowrap;">Save</button>
+        </div>
+        <div id="save-ga4-status" style="font-size:.8rem;color:var(--green);margin-top:8px;min-height:1.2em;"></div>
+
+      </div>
+
+      <div class="card-section">
+        <div class="card-section-label">Kypier Platform Tag</div>
+        <p class="about-host-note">Your site always includes Kypier's platform analytics tag (<span style="font-family:monospace;font-size:.85rem;">GTM-PK8J459C</span>). This powers platform-wide insights and creator referral tracking — it cannot be removed.</p>
+      </div>
+    </div>
+
+    </div><!-- /page analytics -->
 
     <!-- PAGE: payments -->
     <div class="portal-page" data-page="payments" style="display:none">
@@ -3646,6 +3680,58 @@ Add music via Instagram or CapCut before posting.</textarea>
           btn.textContent = 'Save branding';
         }
       });
+    }
+
+    // ── GA4 analytics tag ───────────────────────────────────────
+    var saveGa4Btn   = document.getElementById('save-ga4-btn');
+    var removeGa4Btn = document.getElementById('remove-ga4-btn');
+    async function postGa4(ga4Id) {
+      var status = document.getElementById('save-ga4-status');
+      var errBan = document.getElementById('error-banner');
+      errBan.style.display = 'none';
+      if (status) status.textContent = '';
+      if (saveGa4Btn) { saveGa4Btn.disabled = true; saveGa4Btn.textContent = 'Saving…'; }
+      try {
+        var res  = await fetch(API, {
+          method:  'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            slug:                SLUG,
+            manage_token:        MANAGE_TOKEN,
+            session_token:       SESSION_TOKEN,
+            ga4_measurement_id:  ga4Id,
+          }),
+        });
+        var json = await res.json();
+        if (!json.ok) {
+          if (json.auth === false) { window.location.href = 'https://kypier.com/manage-login?slug=jo-austin'; return; }
+          if (status) status.textContent = json.error || 'Something went wrong.';
+          if (saveGa4Btn) { saveGa4Btn.disabled = false; saveGa4Btn.textContent = 'Save'; }
+        } else {
+          showToast(ga4Id ? '✓ GA4 tag saved — site updating…' : '✓ GA4 tag removed — site updating…');
+          if (status) status.textContent = '';
+          BuildPoller.start();
+          if (saveGa4Btn) { saveGa4Btn.disabled = false; saveGa4Btn.textContent = 'Save'; }
+        }
+      } catch(e) {
+        errBan.textContent = 'Could not connect. Please try again.';
+        errBan.style.display = 'block';
+        if (saveGa4Btn) { saveGa4Btn.disabled = false; saveGa4Btn.textContent = 'Save'; }
+      }
+    }
+    if (saveGa4Btn) {
+      saveGa4Btn.addEventListener('click', function() {
+        var val = (document.getElementById('ga4-id-input') || {}).value?.trim() || '';
+        if (val && !/^G-[A-Z0-9]+$/.test(val)) {
+          var status = document.getElementById('save-ga4-status');
+          if (status) status.textContent = 'Invalid format — should look like G-XXXXXXXXXX';
+          return;
+        }
+        postGa4(val);
+      });
+    }
+    if (removeGa4Btn) {
+      removeGa4Btn.addEventListener('click', function() { postGa4(''); });
     }
 
     // ── Admin email change ──────────────────────────────────────
