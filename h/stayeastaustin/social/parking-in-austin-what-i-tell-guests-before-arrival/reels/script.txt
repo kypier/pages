@@ -1,29 +1,29 @@
 REELS SCRIPT — Parking in Austin: What I Tell Guests Before Arrival
-Generated: 2026-11-30
+Generated: 2026-12-01
 
 [Scene 1 — 5s]
-Voiceover:    Austin parking can wreck your whole day if you don't know these spots
-On screen:    Stop circling Austin
+Voiceover:    Austin parking can eat an hour of your trip if you do it wrong.
+On screen:    Don't waste your trip parking
 
 [Scene 2 — 5s]
-Voiceover:    Franklin Barbecue: skip street parking, use the Red River garage and walk over
-On screen:    Franklin BBQ: use Red River
+Voiceover:    Franklin Barbecue: skip East 11th street parking, use the Red River garage.
+On screen:    Franklin BBQ: use Red River garage
 
 [Scene 3 — 5s]
-Voiceover:    On SoCo, skip the street spots entirely and park behind Alamo Drafthouse on South Lamar
-On screen:    SoCo: park behind Alamo
+Voiceover:    SoCo street spots are a trap. Park behind Alamo Drafthouse on South Lamar instead.
+On screen:    SoCo: park South Lamar lot
 
 [Scene 4 — 5s]
-Voiceover:    6th Street closes to cars on weekends anyway, so just drop at San Jacinto garage and walk in
-On screen:    6th St: San Jacinto garage
+Voiceover:    6th Street closes to cars on weekends anyway. Just drop at San Jacinto garage and walk in.
+On screen:    6th Street: San Jacinto garage
 
 [Scene 5 — 5s]
-Voiceover:    These are the exact tips I give every single guest who stays with me in Austin
-On screen:    Local tips from your host
+Voiceover:    These are the spots locals actually use, not what Google Maps tells you.
+On screen:    Local tips, not Google Maps
 
 [Scene 6 — 5s]
-Voiceover:    Book directly at directbooking dot kypier dot com slash h slash jo-austin, zero fees
-On screen:    Book direct, no fees
+Voiceover:    We share more tips like this when you book directly at StayEastAustin.com, zero fees.
+On screen:    Book at StayEastAustin.com
 
 ---
 Add music via Instagram or CapCut before posting.

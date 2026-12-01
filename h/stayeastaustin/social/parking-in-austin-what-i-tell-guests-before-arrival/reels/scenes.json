@@ -2,43 +2,43 @@
   {
     "scene": 1,
     "duration_seconds": 5,
-    "voiceover": "Austin parking can wreck your whole day if you don't know these spots",
-    "on_screen_text": "Stop circling Austin",
-    "visual_prompt": "Aerial shot of a busy Austin street with cars stuck bumper to bumper, late morning light"
+    "voiceover": "Austin parking can eat an hour of your trip if you do it wrong.",
+    "on_screen_text": "Don't waste your trip parking",
+    "visual_prompt": "Timelapse of cars circling a busy Austin street looking for parking, frustration visible through windshields."
   },
   {
     "scene": 2,
     "duration_seconds": 5,
-    "voiceover": "Franklin Barbecue: skip street parking, use the Red River garage and walk over",
-    "on_screen_text": "Franklin BBQ: use Red River",
-    "visual_prompt": "Wide shot of a busy East 11th Street with full parallel parking and a brisket line visible in the background"
+    "voiceover": "Franklin Barbecue: skip East 11th street parking, use the Red River garage.",
+    "on_screen_text": "Franklin BBQ: use Red River garage",
+    "visual_prompt": "Wide shot of a line of people outside Franklin Barbecue on a sunny Austin morning, smoke rising from the pit."
   },
   {
     "scene": 3,
     "duration_seconds": 5,
-    "voiceover": "On SoCo, skip the street spots entirely and park behind Alamo Drafthouse on South Lamar",
-    "on_screen_text": "SoCo: park behind Alamo",
-    "visual_prompt": "Handheld walk along South Congress Avenue past colorful storefronts on a sunny afternoon"
+    "voiceover": "SoCo street spots are a trap. Park behind Alamo Drafthouse on South Lamar instead.",
+    "on_screen_text": "SoCo: park South Lamar lot",
+    "visual_prompt": "Slow pan down South Congress Avenue showing packed street parking and busy pedestrian sidewalks with shops and murals."
   },
   {
     "scene": 4,
     "duration_seconds": 5,
-    "voiceover": "6th Street closes to cars on weekends anyway, so just drop at San Jacinto garage and walk in",
-    "on_screen_text": "6th St: San Jacinto garage",
-    "visual_prompt": "Lively nighttime shot of 6th Street with neon bar signs, crowds walking, and no cars on the road"
+    "voiceover": "6th Street closes to cars on weekends anyway. Just drop at San Jacinto garage and walk in.",
+    "on_screen_text": "6th Street: San Jacinto garage",
+    "visual_prompt": "Vibrant nighttime shot of 6th Street with neon bar lights, crowds walking freely down the closed-off road."
   },
   {
     "scene": 5,
     "duration_seconds": 5,
-    "voiceover": "These are the exact tips I give every single guest who stays with me in Austin",
-    "on_screen_text": "Local tips from your host",
-    "visual_prompt": "Close-up of a hand writing notes in a small guestbook on a bright kitchen counter"
+    "voiceover": "These are the spots locals actually use, not what Google Maps tells you.",
+    "on_screen_text": "Local tips, not Google Maps",
+    "visual_prompt": "Overhead drone shot of downtown Austin at golden hour showing streets, garages, and the Congress Avenue bridge."
   },
   {
     "scene": 6,
     "duration_seconds": 5,
-    "voiceover": "Book directly at directbooking dot kypier dot com slash h slash jo-austin, zero fees",
-    "on_screen_text": "Book direct, no fees",
-    "visual_prompt": "Clean phone screen showing the direct booking website URL with Austin skyline visible through a window in the background"
+    "voiceover": "We share more tips like this when you book directly at StayEastAustin.com, zero fees.",
+    "on_screen_text": "Book at StayEastAustin.com",
+    "visual_prompt": "Warm interior shot of a stylish East Austin guest room with a phone showing the StayEastAustin.com website on the bed."
   }
 ]
