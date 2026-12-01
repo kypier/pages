@@ -1,0 +1,44 @@
+[
+  {
+    "scene": 1,
+    "duration_seconds": 5,
+    "voiceover": "Austin has a coffee shop open at 3 a.m. and it's actually good.",
+    "on_screen_text": "3 AM coffee. Really.",
+    "visual_prompt": "Wide shot of a glowing coffee shop interior at night, empty streets visible through the window, warm amber lighting contrasting the dark outside."
+  },
+  {
+    "scene": 2,
+    "duration_seconds": 5,
+    "voiceover": "Epoch Coffee in North Loop never closes. Solid espresso, no line, ever.",
+    "on_screen_text": "Epoch Coffee. Open 24/7.",
+    "visual_prompt": "Close-up of a fresh espresso shot being pulled under cafe lighting, hands wrapping around a small ceramic cup, cozy late-night atmosphere in background."
+  },
+  {
+    "scene": 3,
+    "duration_seconds": 5,
+    "voiceover": "Cenote is for slower mornings. Best cortado in the city, staff knows your name.",
+    "on_screen_text": "Cenote. Your neighborhood spot.",
+    "visual_prompt": "Sunlit patio of a small neighborhood cafe, a cortado in a glass sits on a wooden table, lush greenery and warm morning light all around."
+  },
+  {
+    "scene": 4,
+    "duration_seconds": 5,
+    "voiceover": "Figure 8 Coffee is in and out in five minutes. Local beans, zero compromise on quality.",
+    "on_screen_text": "Figure 8. Five minutes flat.",
+    "visual_prompt": "Barista quickly handing a to-go cup over a minimal counter, locally roasted coffee bags displayed on a wooden shelf behind them, bright and clean space."
+  },
+  {
+    "scene": 5,
+    "duration_seconds": 5,
+    "voiceover": "All three are within reach of everything you actually need in East Austin.",
+    "on_screen_text": "All walkable. All worth it.",
+    "visual_prompt": "Smooth aerial drone shot gliding over East Austin streets at golden hour, coffee shops and neighborhoods visible below, warm cinematic color grade."
+  },
+  {
+    "scene": 6,
+    "duration_seconds": 5,
+    "voiceover": "Book your stay directly at stayeastaustin.com. No fees, no middleman.",
+    "on_screen_text": "stayeastaustin.com. No fees.",
+    "visual_prompt": "Clean phone screen mockup showing the stayeastaustin.com website, a hand tapping to book, with a bright East Austin hotel room visible in the background."
+  }
+]
