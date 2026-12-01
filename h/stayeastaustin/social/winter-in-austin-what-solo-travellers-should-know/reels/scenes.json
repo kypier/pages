@@ -2,43 +2,43 @@
   {
     "scene": 1,
     "duration_seconds": 5,
-    "voiceover": "Austin in January might actually be better than Austin in July.",
+    "voiceover": "Austin in January might actually be the best time to visit.",
     "on_screen_text": "Austin's secret season",
-    "visual_prompt": "Aerial drone shot of downtown Austin skyline at golden hour in winter, warm light, nearly empty streets visible below."
+    "visual_prompt": "Wide aerial shot of downtown Austin skyline on a clear winter morning, soft golden light, almost no people visible on the streets below."
   },
   {
     "scene": 2,
     "duration_seconds": 5,
-    "voiceover": "Lady Bird Lake at 8am in winter. Light jacket. Almost no one around.",
-    "on_screen_text": "Lady Bird Lake, 8am",
-    "visual_prompt": "Ground-level shot walking along Lady Bird Lake trail at soft morning light, calm water reflecting trees, one or two distant joggers."
+    "voiceover": "Lady Bird Lake at 8am in winter. Light jacket. Practically empty.",
+    "on_screen_text": "Lady Bird Lake trail",
+    "visual_prompt": "Ground-level shot walking along a calm lakeside trail at sunrise, light mist over the water, one or two distant joggers, bare trees framing the path."
   },
   {
     "scene": 3,
     "duration_seconds": 5,
-    "voiceover": "Franklin Barbecue on a January weekday. Forty-five minutes, not three hours.",
-    "on_screen_text": "Franklin BBQ, no 3hr wait",
-    "visual_prompt": "Close-up of thick sliced brisket being lifted onto butcher paper at Franklin Barbecue, steam rising, short line of people visible in background."
+    "voiceover": "Franklin Barbecue line in winter is 45 minutes, not three hours.",
+    "on_screen_text": "Franklin BBQ, shorter wait",
+    "visual_prompt": "Close-up of a tray of sliced brisket with smoke rising, a short line of maybe five people visible through a window in the background."
   },
   {
     "scene": 4,
     "duration_seconds": 5,
-    "voiceover": "South Congress is still fully alive. Same vibe, way fewer people.",
+    "voiceover": "South Congress is still alive in winter. Same vibe, way fewer people.",
     "on_screen_text": "SoCo without the crowds",
-    "visual_prompt": "Slow walk down South Congress Avenue past colorful storefronts and cafe patios on a bright cool winter afternoon, light foot traffic."
+    "visual_prompt": "Slow walk down South Congress Avenue on a mild winter afternoon, colorful storefronts open, a handful of people strolling, no congestion."
   },
   {
     "scene": 5,
     "duration_seconds": 5,
-    "voiceover": "Sixty degrees, sunny, and the whole city feels like it belongs to you.",
-    "on_screen_text": "60 degrees and wide open",
-    "visual_prompt": "Wide shot of a person sitting alone on a sunny patio with coffee, Austin street art mural visible behind them, relaxed and unhurried."
+    "voiceover": "Light jacket weather, calm mornings, no waiting. That is Austin in January.",
+    "on_screen_text": "Winter Austin is different",
+    "visual_prompt": "Montage-style three-second clips: someone sipping coffee outside a SoCo cafe, a quiet trail view, a plate of barbecue landing on a picnic table."
   },
   {
     "scene": 6,
     "duration_seconds": 5,
-    "voiceover": "Book directly at stayeastaustin.com. No fees, no middleman.",
-    "on_screen_text": "stayeastaustin.com, no fees",
-    "visual_prompt": "Cozy hotel room interior with warm lighting and large window showing the Austin skyline, phone on bed displaying the booking website."
+    "voiceover": "Book directly at directbooking.kypier.com slash h slash jo-austin. Zero fees.",
+    "on_screen_text": "Book direct, no fees",
+    "visual_prompt": "Clean graphic of the booking URL centered on screen with a warm Austin cityscape photo blurred in the background, subtle animated underline drawing under the link."
   }
 ]
