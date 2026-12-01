@@ -1,0 +1,14 @@
+{
+  "article_slug": "new-years-eve-in-austin-local-picks",
+  "host_slug": "stayeastaustin",
+  "generated_at": "2026-12-01T00:44:30.396Z",
+  "carousel": {
+    "status": "ready",
+    "slide_count": 6,
+    "image_model": "gemini-3.1-flash-image"
+  },
+  "reels": {
+    "status": "script_ready",
+    "generated_at": "2026-12-01T00:44:40.538Z"
+  }
+}

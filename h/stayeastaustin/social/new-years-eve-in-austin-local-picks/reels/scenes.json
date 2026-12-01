@@ -1,0 +1,44 @@
+[
+  {
+    "scene": 1,
+    "duration_seconds": 5,
+    "voiceover": "Austin fills up faster than almost any city in the US for New Year's Eve",
+    "on_screen_text": "Austin NYE hits different",
+    "visual_prompt": "Aerial drone shot of downtown Austin at night with glowing city lights and crowds along 6th Street, festive energy"
+  },
+  {
+    "scene": 2,
+    "duration_seconds": 5,
+    "voiceover": "6th Street closes to cars and gets shoulder to shoulder by 10pm, go early",
+    "on_screen_text": "6th Street, get there early",
+    "visual_prompt": "Ground level shot of a packed 6th Street Austin at night, neon bar signs, crowds of people celebrating"
+  },
+  {
+    "scene": 3,
+    "duration_seconds": 5,
+    "voiceover": "Lady Bird Lake pedestrian bridge is the best free fireworks view in the whole city",
+    "on_screen_text": "Free view, zero cover",
+    "visual_prompt": "Wide shot from a pedestrian bridge over Lady Bird Lake with fireworks bursting above the Austin skyline reflecting on the water"
+  },
+  {
+    "scene": 4,
+    "duration_seconds": 5,
+    "voiceover": "SoCo has ticketed dinners with live music if you want something way more low key",
+    "on_screen_text": "SoCo, book by November",
+    "visual_prompt": "Warm candlelit restaurant on South Congress Avenue with a live band playing in the background and guests toasting"
+  },
+  {
+    "scene": 5,
+    "duration_seconds": 5,
+    "voiceover": "These spots are within walking distance if you stay on the east side of downtown",
+    "on_screen_text": "Stay close to everything",
+    "visual_prompt": "Handheld walking shot down an East Austin street at night, string lights overhead, boutique hotel entrance in view"
+  },
+  {
+    "scene": 6,
+    "duration_seconds": 5,
+    "voiceover": "Book directly at stayeastaustin.com and you pay zero extra fees, seriously",
+    "on_screen_text": "Book direct, no fees",
+    "visual_prompt": "Clean close up shot of a phone screen loading stayeastaustin.com with Austin skyline visible through a hotel window in the background"
+  }
+]
