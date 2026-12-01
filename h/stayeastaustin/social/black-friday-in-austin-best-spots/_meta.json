@@ -1,0 +1,14 @@
+{
+  "article_slug": "black-friday-in-austin-best-spots",
+  "host_slug": "stayeastaustin",
+  "generated_at": "2026-12-01T01:08:50.730Z",
+  "carousel": {
+    "status": "ready",
+    "slide_count": 6,
+    "image_model": "gemini-3.1-flash-image"
+  },
+  "reels": {
+    "status": "script_ready",
+    "generated_at": "2026-12-01T01:09:01.839Z"
+  }
+}

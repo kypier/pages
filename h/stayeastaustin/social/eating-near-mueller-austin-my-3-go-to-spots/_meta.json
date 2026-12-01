@@ -1,0 +1,14 @@
+{
+  "article_slug": "eating-near-mueller-austin-my-3-go-to-spots",
+  "host_slug": "stayeastaustin",
+  "generated_at": "2026-12-01T01:08:57.313Z",
+  "carousel": {
+    "status": "ready",
+    "slide_count": 6,
+    "image_model": "gemini-3.1-flash-image"
+  },
+  "reels": {
+    "status": "script_ready",
+    "generated_at": "2026-12-01T01:09:07.481Z"
+  }
+}

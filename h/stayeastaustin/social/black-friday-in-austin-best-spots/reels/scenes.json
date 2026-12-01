@@ -1,0 +1,44 @@
+[
+  {
+    "scene": 1,
+    "duration_seconds": 5,
+    "voiceover": "Austin's best Black Friday shopping has zero stampedes and zero mall parking.",
+    "on_screen_text": "Skip the mall chaos",
+    "visual_prompt": "Aerial drone shot gliding down a sunny South Congress Avenue lined with colorful independent storefronts, light foot traffic, golden hour light."
+  },
+  {
+    "scene": 2,
+    "duration_seconds": 5,
+    "voiceover": "South Congress is doing Black Friday their own way, real deals, actual vibe.",
+    "on_screen_text": "SoCo real deals",
+    "visual_prompt": "Handheld walk through Uncommon Objects vintage shop, shelves packed with quirky antiques and curiosities, warm tungsten lighting."
+  },
+  {
+    "scene": 3,
+    "duration_seconds": 5,
+    "voiceover": "Austin Antique Mall gets wild this weekend, more vendors, more inventory, more finds.",
+    "on_screen_text": "Massive. Genuinely good.",
+    "visual_prompt": "Wide shot panning across rows of furniture, art, and vintage goods inside a large bustling antique mall with shoppers browsing."
+  },
+  {
+    "scene": 4,
+    "duration_seconds": 5,
+    "voiceover": "2nd Street District is local boutiques, easy parking, coffee breaks built right in.",
+    "on_screen_text": "Boutiques plus coffee",
+    "visual_prompt": "Street level shot walking past charming local boutique windows near the Texas Capitol dome visible in the background, calm sidewalks."
+  },
+  {
+    "scene": 5,
+    "duration_seconds": 5,
+    "voiceover": "All three spots are within fifteen minutes of where you should be staying anyway.",
+    "on_screen_text": "Stay close to it all",
+    "visual_prompt": "Smooth tracking shot of a stylish East Austin hotel exterior with string lights and a warm inviting entrance at dusk."
+  },
+  {
+    "scene": 6,
+    "duration_seconds": 5,
+    "voiceover": "Book directly at stayeastaustin.com and pay zero fees. Link is in the bio.",
+    "on_screen_text": "No fees. Book direct.",
+    "visual_prompt": "Close up of a phone screen showing stayeastaustin.com with a finger tapping the booking button, clean bright background."
+  }
+]

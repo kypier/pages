@@ -1,0 +1,14 @@
+{
+  "article_slug": "thanksgiving-in-austin-local-picks",
+  "host_slug": "stayeastaustin",
+  "generated_at": "2026-12-01T01:08:32.229Z",
+  "carousel": {
+    "status": "ready",
+    "slide_count": 6,
+    "image_model": "gemini-3.1-flash-image"
+  },
+  "reels": {
+    "status": "script_ready",
+    "generated_at": "2026-12-01T01:08:42.766Z"
+  }
+}

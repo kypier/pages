@@ -1,0 +1,44 @@
+[
+  {
+    "scene": 1,
+    "duration_seconds": 5,
+    "voiceover": "Austin has three restaurants worth flying in for. Here they are.",
+    "on_screen_text": "Worth the flight alone",
+    "visual_prompt": "Aerial drone shot gliding low over East Austin at golden hour, rooftops and string lights visible below."
+  },
+  {
+    "scene": 2,
+    "duration_seconds": 5,
+    "voiceover": "Contigo. Big open patio, seasonal menu, get the pork chop if it's on.",
+    "on_screen_text": "Contigo. Get the pork chop.",
+    "visual_prompt": "A thick seared pork chop on a wooden table in a warmly lit outdoor patio strung with Edison bulbs."
+  },
+  {
+    "scene": 3,
+    "duration_seconds": 5,
+    "voiceover": "Dai Due is a butcher shop and a restaurant. The breakfast tacos use their own chorizo.",
+    "on_screen_text": "Dai Due. House-made everything.",
+    "visual_prompt": "Close-up of a breakfast taco being unwrapped, stuffed with golden chorizo and eggs on a hand-pressed tortilla."
+  },
+  {
+    "scene": 4,
+    "duration_seconds": 5,
+    "voiceover": "Apis uses honey all over the menu. Go slow, order everything, no rush.",
+    "on_screen_text": "Apis. Honey. Slow dinner. Yes.",
+    "visual_prompt": "A drizzle of golden honey over a beautifully plated dish at a candlelit table inside a quiet restaurant."
+  },
+  {
+    "scene": 5,
+    "duration_seconds": 5,
+    "voiceover": "All three are in East Austin, which means your hotel matters. Stay close.",
+    "on_screen_text": "Stay East. Walk everywhere.",
+    "visual_prompt": "A person strolling down a tree-lined East Austin street at dusk, neon signs glowing in the background."
+  },
+  {
+    "scene": 6,
+    "duration_seconds": 5,
+    "voiceover": "Book directly at stayeastaustin.com. No fees, no middleman.",
+    "on_screen_text": "stayeastaustin.com, no fees",
+    "visual_prompt": "A clean, sun-filled hotel room with a made bed and open window overlooking East Austin rooftops in the morning light."
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "scene": 1,
+    "duration_seconds": 5,
+    "voiceover": "Most Austin restaurants close on Thanksgiving. These three actually stay open.",
+    "on_screen_text": "Austin Thanksgiving secrets",
+    "visual_prompt": "Aerial shot of downtown Austin at golden hour, streets quiet, warm autumn light over the Colorado River."
+  },
+  {
+    "scene": 2,
+    "duration_seconds": 5,
+    "voiceover": "Fixe Social House does a full sit-down Thanksgiving dinner. Call ahead, do not just book online.",
+    "on_screen_text": "Call, don't just click",
+    "visual_prompt": "Close-up of an elegantly plated Thanksgiving turkey dish on a candlelit table inside a warm, dimly lit Southern restaurant."
+  },
+  {
+    "scene": 3,
+    "duration_seconds": 5,
+    "voiceover": "Lady Bird Lake Trail on Thanksgiving morning is genuinely one of the best things about Austin.",
+    "on_screen_text": "Locals only know this",
+    "visual_prompt": "Slow handheld walk along Lady Bird Lake at sunrise, locals jogging with dogs, still water reflecting soft orange sky."
+  },
+  {
+    "scene": 4,
+    "duration_seconds": 5,
+    "voiceover": "Solo traveler or a couple? Perla's on South Congress is low-key, good, no big production.",
+    "on_screen_text": "No fuss, just good food",
+    "visual_prompt": "Outdoor patio brunch shot at Perla's on a sunny Austin morning, fresh oysters and cocktails on a simple wooden table."
+  },
+  {
+    "scene": 5,
+    "duration_seconds": 5,
+    "voiceover": "SoCo has a handful of spots open for Thanksgiving brunch if you want to keep it easy.",
+    "on_screen_text": "SoCo stays open",
+    "visual_prompt": "Slow stroll down South Congress Avenue on a bright autumn morning, eclectic storefronts and café signs visible."
+  },
+  {
+    "scene": 6,
+    "duration_seconds": 5,
+    "voiceover": "Book your stay directly at stayeastaustin.com. No fees, ever.",
+    "on_screen_text": "stayeastaustin.com, no fees",
+    "visual_prompt": "Clean hotel room interior with warm lighting and an Austin city view through large windows, URL displayed as a simple lower-third graphic."
+  }
+]
