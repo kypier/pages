@@ -2,43 +2,43 @@
   {
     "scene": 1,
     "duration_seconds": 5,
-    "voiceover": "Austin in December is basically a cheat code most tourists completely miss.",
+    "voiceover": "December is actually the best time to visit Austin, and nobody talks about it.",
     "on_screen_text": "Austin's secret season",
-    "visual_prompt": "Aerial drone shot of downtown Austin skyline at golden hour with almost no people visible on the streets below, warm winter light."
+    "visual_prompt": "Wide aerial shot of downtown Austin skyline reflecting on Lady Bird Lake at golden hour, cool misty morning light, almost no people visible."
   },
   {
     "scene": 2,
     "duration_seconds": 5,
-    "voiceover": "Lady Bird Lake trail in December, cool air, empty paths, skyline all to yourself.",
-    "on_screen_text": "No crowds. Just views.",
-    "visual_prompt": "Person jogging alone on a wide paved trail beside a calm lake with the full Austin downtown skyline reflected in the water on a clear winter morning."
+    "voiceover": "Lady Bird Lake Trail in December feels like you rented the whole city.",
+    "on_screen_text": "Skyline, no crowds",
+    "visual_prompt": "Ground-level walking shot along a paved lakeside trail with the Austin skyline directly ahead, bare trees framing the path, one or two joggers in the distance."
   },
   {
     "scene": 3,
     "duration_seconds": 5,
-    "voiceover": "Franklin Barbecue, Christmas week, weekday morning. The line is actually manageable.",
-    "on_screen_text": "Franklin. No 2-hour wait.",
-    "visual_prompt": "Close-up slow motion shot of a pitmaster slicing a glossy brisket on a wooden block, smoke rising, sauce pooling on the meat."
+    "voiceover": "Franklin Barbecue, Christmas week, shorter line than you have ever seen.",
+    "on_screen_text": "Franklin. Shorter line.",
+    "visual_prompt": "Close-up slow motion shot of thick brisket being sliced on a butcher block, smoke rising, rich dark bark visible, warm indoor BBQ joint lighting."
   },
   {
     "scene": 4,
     "duration_seconds": 5,
-    "voiceover": "South Congress does holiday shopping right. Independent stores, good coffee, zero chaos.",
-    "on_screen_text": "SoCo holiday, no stress.",
-    "visual_prompt": "Wide walking-level shot of South Congress Avenue with string lights on storefronts, a few relaxed shoppers strolling past colorful independent shops on a sunny December afternoon."
+    "voiceover": "South Congress is doing holiday stuff but keeping it chill. No chaos.",
+    "on_screen_text": "SoCo holiday, no stress",
+    "visual_prompt": "Handheld walk along South Congress Avenue sidewalk, independent shop windows with simple holiday lights, people strolling casually, warm afternoon sun."
   },
   {
     "scene": 5,
     "duration_seconds": 5,
-    "voiceover": "You can walk the whole strip in 20 minutes and actually feel like a local.",
-    "on_screen_text": "Walk it. Own it.",
-    "visual_prompt": "POV walking shot down South Congress Avenue past coffee shop windows and boutique signs, slow and unhurried, warm afternoon light hitting the pavement."
+    "voiceover": "You can walk the whole strip in 20 minutes, grab good coffee, feel zero rush.",
+    "on_screen_text": "Coffee, shops, no rush",
+    "visual_prompt": "POV shot of hands wrapping around a ceramic coffee cup outside a small Austin cafe on South Congress, string lights visible in the background window."
   },
   {
     "scene": 6,
     "duration_seconds": 5,
-    "voiceover": "Book directly at stayeastaustin.com. No fees, no middleman, just a great stay.",
-    "on_screen_text": "stayeastaustin.com, no fees",
-    "visual_prompt": "Clean bright hotel room with large windows showing a sunny Austin street outside, a coffee mug on the windowsill, inviting and minimal."
+    "voiceover": "Book directly at the link below and you skip every single fee.",
+    "on_screen_text": "No fees. Book direct.",
+    "visual_prompt": "Clean minimal screen recording style animation of the booking URL appearing on a warm neutral background with a simple tap-here finger icon pulsing below it."
   }
 ]
