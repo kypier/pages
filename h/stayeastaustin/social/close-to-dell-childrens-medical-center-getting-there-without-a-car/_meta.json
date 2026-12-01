@@ -1,0 +1,14 @@
+{
+  "article_slug": "close-to-dell-childrens-medical-center-getting-there-without-a-car",
+  "host_slug": "stayeastaustin",
+  "generated_at": "2026-12-01T06:56:52.750Z",
+  "carousel": {
+    "status": "ready",
+    "slide_count": 6,
+    "image_model": "gemini-3.1-flash-image"
+  },
+  "reels": {
+    "status": "script_ready",
+    "generated_at": "2026-12-01T06:57:02.612Z"
+  }
+}
