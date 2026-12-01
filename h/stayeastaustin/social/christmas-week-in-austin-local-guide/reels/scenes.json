@@ -1,0 +1,44 @@
+[
+  {
+    "scene": 1,
+    "duration_seconds": 5,
+    "voiceover": "Austin in December is basically a cheat code most tourists completely miss.",
+    "on_screen_text": "Austin's secret season",
+    "visual_prompt": "Aerial drone shot of downtown Austin skyline at golden hour with almost no people visible on the streets below, warm winter light."
+  },
+  {
+    "scene": 2,
+    "duration_seconds": 5,
+    "voiceover": "Lady Bird Lake trail in December, cool air, empty paths, skyline all to yourself.",
+    "on_screen_text": "No crowds. Just views.",
+    "visual_prompt": "Person jogging alone on a wide paved trail beside a calm lake with the full Austin downtown skyline reflected in the water on a clear winter morning."
+  },
+  {
+    "scene": 3,
+    "duration_seconds": 5,
+    "voiceover": "Franklin Barbecue, Christmas week, weekday morning. The line is actually manageable.",
+    "on_screen_text": "Franklin. No 2-hour wait.",
+    "visual_prompt": "Close-up slow motion shot of a pitmaster slicing a glossy brisket on a wooden block, smoke rising, sauce pooling on the meat."
+  },
+  {
+    "scene": 4,
+    "duration_seconds": 5,
+    "voiceover": "South Congress does holiday shopping right. Independent stores, good coffee, zero chaos.",
+    "on_screen_text": "SoCo holiday, no stress.",
+    "visual_prompt": "Wide walking-level shot of South Congress Avenue with string lights on storefronts, a few relaxed shoppers strolling past colorful independent shops on a sunny December afternoon."
+  },
+  {
+    "scene": 5,
+    "duration_seconds": 5,
+    "voiceover": "You can walk the whole strip in 20 minutes and actually feel like a local.",
+    "on_screen_text": "Walk it. Own it.",
+    "visual_prompt": "POV walking shot down South Congress Avenue past coffee shop windows and boutique signs, slow and unhurried, warm afternoon light hitting the pavement."
+  },
+  {
+    "scene": 6,
+    "duration_seconds": 5,
+    "voiceover": "Book directly at stayeastaustin.com. No fees, no middleman, just a great stay.",
+    "on_screen_text": "stayeastaustin.com, no fees",
+    "visual_prompt": "Clean bright hotel room with large windows showing a sunny Austin street outside, a coffee mug on the windowsill, inviting and minimal."
+  }
+]

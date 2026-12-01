@@ -1,0 +1,14 @@
+{
+  "article_slug": "christmas-week-in-austin-local-guide",
+  "host_slug": "stayeastaustin",
+  "generated_at": "2026-12-01T00:26:22.964Z",
+  "carousel": {
+    "status": "ready",
+    "slide_count": 6,
+    "image_model": "gemini-3.1-flash-image"
+  },
+  "reels": {
+    "status": "script_ready",
+    "generated_at": "2026-12-01T00:26:34.686Z"
+  }
+}
