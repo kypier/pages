@@ -3,42 +3,42 @@
     "scene": 1,
     "duration_seconds": 5,
     "voiceover": "Austin has driverless cars running to the hospital at two in the morning.",
-    "on_screen_text": "No. Really.",
-    "visual_prompt": "A Waymo robotaxi gliding through empty East Austin streets at night, streetlights reflecting on wet pavement."
+    "on_screen_text": "No driver. No wait.",
+    "visual_prompt": "A Waymo autonomous vehicle gliding through quiet, softly lit East Austin streets at night, streetlights reflecting off wet pavement."
   },
   {
     "scene": 2,
     "duration_seconds": 5,
-    "voiceover": "Walk it both ways every day. Flat, easy, actually clears your head.",
-    "on_screen_text": "Walk to decompress.",
-    "visual_prompt": "A person walking a calm tree-lined sidewalk in East Austin during golden hour, relaxed pace."
+    "voiceover": "Guests walk it both ways every day just to clear their heads.",
+    "on_screen_text": "Walk it off.",
+    "visual_prompt": "A person walking a flat, tree-lined East Austin sidewalk in soft morning light, relaxed pace, earbuds in."
   },
   {
     "scene": 3,
     "duration_seconds": 5,
-    "voiceover": "Grab a Lime scooter. Four minutes to the hospital entrance, no parking drama.",
-    "on_screen_text": "4 mins. No parking.",
-    "visual_prompt": "A person hopping on a Lime scooter in East Austin, riding quickly past colorful murals in daylight."
+    "voiceover": "Lime scooters get you to the hospital entrance in four minutes flat.",
+    "on_screen_text": "4 minutes. No parking.",
+    "visual_prompt": "A person hopping on a Lime scooter on a bright East Austin street, moving quickly past parked cars toward a hospital entrance."
   },
   {
     "scene": 4,
     "duration_seconds": 5,
-    "voiceover": "Waymo runs all night. Two a.m. discharge, no waiting, no worrying.",
-    "on_screen_text": "24/7 driverless rides.",
-    "visual_prompt": "Interior shot of a Waymo at night, empty front seat, city lights passing through the windows."
+    "voiceover": "Waymo runs all night. No surge pricing, no waiting around.",
+    "on_screen_text": "2am ride? Covered.",
+    "visual_prompt": "Interior shot of a Waymo at night, empty front seat, city lights passing through the windows, calm and quiet."
   },
   {
     "scene": 5,
     "duration_seconds": 5,
-    "voiceover": "Guests use all three throughout a stay. It actually works out here.",
-    "on_screen_text": "Flexible. Easy. Tested.",
-    "visual_prompt": "Quick split screen of walking path, scooter, and Waymo exterior in East Austin daylight."
+    "voiceover": "Every option is dock-free, driverless, or on foot. No car needed.",
+    "on_screen_text": "Skip the rental car.",
+    "visual_prompt": "Split-screen of walking path, scooter, and Waymo exterior shown in quick succession against East Austin backdrops."
   },
   {
     "scene": 6,
     "duration_seconds": 5,
-    "voiceover": "Book directly at stayeastaustin.com. No fees, no middleman.",
-    "on_screen_text": "stayeastaustin.com",
-    "visual_prompt": "Clean shot of a welcoming East Austin guesthouse exterior with the URL displayed as a simple text overlay."
+    "voiceover": "Book directly at stayeastaustin.com. Zero fees.",
+    "on_screen_text": "Book direct. No fees.",
+    "visual_prompt": "Clean, warmly lit room interior with a phone showing the stayeastaustin.com website, calm and welcoming."
   }
 ]
