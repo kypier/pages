@@ -1,0 +1,44 @@
+[
+  {
+    "scene": 1,
+    "duration_seconds": 5,
+    "voiceover": "Nairobi families have done Christmas the same way for decades and it slaps",
+    "on_screen_text": "Nairobi Christmas hits different",
+    "visual_prompt": "Aerial wide shot of Nairobi skyline on a bright sunny day with green trees in the foreground, festive energy."
+  },
+  {
+    "scene": 2,
+    "duration_seconds": 5,
+    "voiceover": "Carnivore Restaurant is not a tourist trap, real Nairobi families do Christmas lunch here",
+    "on_screen_text": "Carnivore: a family tradition",
+    "visual_prompt": "Close-up of smoky skewers of meat being carved tableside at an open-air restaurant with families laughing in the background."
+  },
+  {
+    "scene": 3,
+    "duration_seconds": 5,
+    "voiceover": "Westgate Mall goes full festive and somehow you always stay two hours longer than planned",
+    "on_screen_text": "Westgate: stay longer than planned",
+    "visual_prompt": "Busy mall food court decorated with Christmas lights and ornaments, shoppers smiling and carrying bags."
+  },
+  {
+    "scene": 4,
+    "duration_seconds": 5,
+    "voiceover": "Christmas Day in Karura Forest, every family has a picnic blanket and nobody wants to leave",
+    "on_screen_text": "Karura: pack a picnic",
+    "visual_prompt": "Families spread across a lush forest trail with picnic baskets and children running between tall trees in soft morning light."
+  },
+  {
+    "scene": 5,
+    "duration_seconds": 5,
+    "voiceover": "Entry is KES 174 for residents, KES 850 for non-residents, pay at the gate via eCitizen",
+    "on_screen_text": "Budget for the gate fee",
+    "visual_prompt": "A person tapping a phone to pay at a park entrance gate surrounded by green forest, sunlight filtering through the trees."
+  },
+  {
+    "scene": 6,
+    "duration_seconds": 5,
+    "voiceover": "Book your stay directly at the link below, no fees, no middlemen, just you and Nairobi",
+    "on_screen_text": "Book direct. Zero fees.",
+    "visual_prompt": "Clean close-up of a phone screen showing a hotel booking page, thumb tapping confirm, with a cozy room visible in the background."
+  }
+]

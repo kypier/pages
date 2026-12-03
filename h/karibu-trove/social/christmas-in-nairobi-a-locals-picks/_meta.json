@@ -1,0 +1,14 @@
+{
+  "article_slug": "christmas-in-nairobi-a-locals-picks",
+  "host_slug": "karibu-trove",
+  "generated_at": "2026-12-03T06:52:33.780Z",
+  "carousel": {
+    "status": "ready",
+    "slide_count": 6,
+    "image_model": "gemini-3.1-flash-image"
+  },
+  "reels": {
+    "status": "script_ready",
+    "generated_at": "2026-12-03T06:52:45.224Z"
+  }
+}
