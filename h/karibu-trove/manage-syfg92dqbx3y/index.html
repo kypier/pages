@@ -58,7 +58,7 @@
 
     /* ── Page header ── */
     .page-header {
-      max-width: 760px;
+      max-width: 1060px;
       margin: 0 auto;
       padding: 36px 24px 24px;
     }
@@ -70,8 +70,87 @@
     }
     .page-header p { font-size: .9rem; color: var(--muted); }
 
-    /* ── Main layout ── */
-    .main { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    /* ── Portal shell: sidebar + content ── */
+    .portal-shell {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 24px 100px;
+      display: flex;
+      align-items: flex-start;
+      gap: 32px;
+    }
+
+    /* ── Left nav ── */
+    .portal-sidenav {
+      width: 188px;
+      flex-shrink: 0;
+      position: sticky;
+      top: 72px;
+      margin-top: 32px;
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .sidenav-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 16px;
+      font-size: .875rem;
+      font-weight: 500;
+      color: var(--muted);
+      cursor: pointer;
+      border-left: 3px solid transparent;
+      transition: background .12s, color .12s, border-color .12s;
+      text-decoration: none;
+      user-select: none;
+    }
+    .sidenav-item:hover { background: var(--cream); color: var(--text); }
+    .sidenav-item.active { background: var(--cream); color: var(--green); font-weight: 600; border-left-color: var(--green); }
+    .sidenav-item .nav-icon { font-size: 1rem; opacity: .7; flex-shrink: 0; }
+    .sidenav-divider { height: 1px; background: var(--sand); margin: 4px 0; }
+
+    /* ── Main content ── */
+    .main { flex: 1; min-width: 0; }
+
+    /* ── Mobile nav tabs (replaces sidenav below 768px) ── */
+    .portal-mobnav {
+      display: none;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      gap: 4px;
+      padding: 0 24px 12px;
+      max-width: 1060px;
+      margin: 0 auto;
+    }
+    .portal-mobnav::-webkit-scrollbar { display: none; }
+    .mobnav-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 20px;
+      font-size: .82rem;
+      font-weight: 500;
+      color: var(--muted);
+      background: #fff;
+      border: 1.5px solid var(--sand);
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background .12s, color .12s, border-color .12s;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .mobnav-item:hover, .mobnav-item.active { background: var(--green); color: #fff; border-color: var(--green); }
+
+    @media (max-width: 768px) {
+      .portal-shell { flex-direction: column; gap: 0; padding: 0 0 100px; }
+      .portal-sidenav { display: none; }
+      .portal-mobnav { display: flex; }
+      .main { padding: 0 16px; }
+    }
 
     /* ── Section label ── */
     .section-label {
@@ -82,6 +161,7 @@
       color: var(--light);
       margin: 32px 0 12px;
     }
+    .portal-page > .section-label:first-child { margin-top: 0; }
 
     /* ── Cards ── */
     .card {
@@ -667,12 +747,61 @@
     <p>Manage your direct booking site</p>
   </div>
 
-  <div class="main">
+  <!-- ── Mobile nav tabs ── -->
+  <nav class="portal-mobnav" id="portal-mobnav">
+    <a class="mobnav-item active" href="#sec-listings" data-section="listings">🏠 Listings</a>
+    <a class="mobnav-item" href="#sec-about" data-section="content">✍️ Content</a>
+    <a class="mobnav-item" href="#sec-branding" data-section="branding">🎨 Branding</a>
+    <a class="mobnav-item" href="#sec-account" data-section="account">👤 Account</a>
+    <a class="mobnav-item" href="#sec-analytics" data-section="analytics">📈 Analytics</a>
+    <a class="mobnav-item" href="#sec-payments" data-section="payments">💰 Payments</a>
+    <a class="mobnav-item" href="#sec-billing" data-section="billing">📊 Billing</a>
+  </nav>
+
+  <!-- ── Portal shell ── -->
+  <div class="portal-shell">
+
+    <!-- ── Left nav ── -->
+    <nav class="portal-sidenav" id="portal-sidenav">
+      <a class="sidenav-item active" href="#sec-listings" data-section="listings">
+        <span class="nav-icon">🏠</span> Listings
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-about" data-section="content">
+        <span class="nav-icon">✍️</span> Content
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-branding" data-section="branding">
+        <span class="nav-icon">🎨</span> Branding
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-account" data-section="account">
+        <span class="nav-icon">👤</span> Account
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-analytics" data-section="analytics">
+        <span class="nav-icon">📈</span> Analytics
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-payments" data-section="payments">
+        <span class="nav-icon">💰</span> Payments
+      </a>
+      <div class="sidenav-divider"></div>
+      <a class="sidenav-item" href="#sec-billing" data-section="billing">
+        <span class="nav-icon">📊</span> Billing
+      </a>
+    </nav>
+
+    <!-- ── Main content ── -->
+    <div class="main">
 
     <div class="error-banner" id="error-banner"></div>
 
+    <!-- PAGE: listings -->
+    <div class="portal-page" data-page="listings">
+
     <!-- ── Your Listings ── -->
-    <div class="section-label">Your Listings</div>
+    <div class="section-label" id="sec-listings">Your Listings</div>
 
     <div class="card" id="listing-card">
 
@@ -711,7 +840,7 @@
             <div>
               <label>Nightly rate <span class="hint">direct booking</span></label>
               <input type="number" class="listing-rate" data-id="1618301158226895857"
-                value="65" min="1" placeholder="e.g. 8500" />
+                value="60" min="1" placeholder="e.g. 8500" />
             </div>
             <div>
               <label>Currency</label>
@@ -719,6 +848,7 @@
                 <option value="usd" selected>USD ($)</option>
                 <option value="gbp" >GBP (£)</option>
                 <option value="eur" >EUR (€)</option>
+                <option value="kes" >KES (KSh)</option>
               </select>
             </div>
           </div>
@@ -793,7 +923,7 @@
             <div>
               <label>Nightly rate <span class="hint">direct booking</span></label>
               <input type="number" class="listing-rate" data-id="1618073186043694871"
-                value="80" min="1" placeholder="e.g. 8500" />
+                value="60" min="1" placeholder="e.g. 8500" />
             </div>
             <div>
               <label>Currency</label>
@@ -801,6 +931,7 @@
                 <option value="usd" selected>USD ($)</option>
                 <option value="gbp" >GBP (£)</option>
                 <option value="eur" >EUR (€)</option>
+                <option value="kes" >KES (KSh)</option>
               </select>
             </div>
           </div>
@@ -879,10 +1010,15 @@
       <div class="add-account-status" id="add-account-status"></div>
     </div>
 
+    </div><!-- /page listings -->
+
+    <!-- PAGE: content -->
+    <div class="portal-page" data-page="content" style="display:none">
+
     <!-- ── About You ── -->
-    <div class="section-label">About You</div>
+    <div class="section-label" id="sec-about">About You</div>
     <div class="card about-host-card">
-      <div class="card-section">
+      <div class="card-section" >
         <div class="card-section-label">Host bio</div>
         <p class="about-host-note">Shown below your name on each listing page.</p>
         <textarea id="about-host" maxlength="300"
@@ -892,7 +1028,7 @@
     </div>
 
     <!-- ── Contact Methods ── -->
-    <div class="section-label">Contact Methods</div>
+    <div class="section-label" id="sec-contact">Contact Methods</div>
     <div class="card">
       <div class="card-section">
         <div class="card-section-label">How guests reach you</div>
@@ -904,7 +1040,7 @@
             <div style="font-size:.8rem;color:var(--muted);">+15127978671</div>
           </div>
           <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:.875rem;">
-            <input type="checkbox" id="contact-wa-toggle"  style="width:16px;height:16px;">
+            <input type="checkbox" id="contact-wa-toggle" checked style="width:16px;height:16px;">
             Show
           </label>
         </div>
@@ -913,30 +1049,66 @@
           <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
             <div style="font-size:.875rem;font-weight:600;">Email</div>
             <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:.875rem;">
-              <input type="checkbox" id="contact-email-toggle" checked style="width:16px;height:16px;">
+              <input type="checkbox" id="contact-email-toggle"  style="width:16px;height:16px;">
               Show
             </label>
           </div>
-          <input type="email" id="contact-email-value" placeholder="your@email.com" value="hello@kaributrove.com" />
+          <input type="email" id="contact-email-value" placeholder="your@email.com" value="" />
         </div>
 
         <div style="padding:12px 0;">
           <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
             <div style="font-size:.875rem;font-weight:600;">Instagram</div>
             <label style="display:flex;align-items:center;gap:8px;cursor:pointer;font-size:.875rem;">
-              <input type="checkbox" id="contact-instagram-toggle" checked style="width:16px;height:16px;">
+              <input type="checkbox" id="contact-instagram-toggle"  style="width:16px;height:16px;">
               Show
             </label>
           </div>
-          <input type="text" id="contact-instagram-value" placeholder="yourbrand (without @)" value="go_with_trove" />
+          <input type="text" id="contact-instagram-value" placeholder="yourbrand (without @)" value="" />
         </div>
       </div>
     </div>
 
-    <!-- ── Branding ── -->
-    <div class="section-label">Branding</div>
+    </div><!-- /page content -->
+
+    <!-- PAGE: account -->
+    <div class="portal-page" data-page="account" style="display:none">
+
+    <!-- ── Account ── -->
+    <div class="section-label" id="sec-account">Account</div>
     <div class="card">
       <div class="card-section">
+        <div class="card-section-label">Admin email</div>
+        <p class="about-host-note">Your login email and where system notifications are sent.</p>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <input type="email" id="admin-email-input" value="" placeholder="you@example.com" style="flex:1;" autocomplete="off" />
+          <button type="button" class="save-btn" id="change-email-btn" style="white-space:nowrap;">Update email</button>
+        </div>
+        <span class="save-status" id="change-email-status" style="font-size:.8rem;"></span>
+      </div>
+    </div>
+
+    </div><!-- /page account -->
+
+    <!-- PAGE: branding -->
+    <div class="portal-page" data-page="branding" style="display:none">
+
+    <!-- ── Branding ── -->
+    <div class="section-label" id="sec-branding">Branding</div>
+    <div class="card">
+      <div class="card-section">
+        <div class="card-section-label">Brand name &amp; tagline</div>
+        <label style="display:block;margin-bottom:8px;">
+          <span style="font-size:.875rem;font-weight:500;display:block;margin-bottom:4px;">Brand name</span>
+          <input type="text" id="branding-name" value="Karibu Trove" placeholder="Your brand name" maxlength="80" autocomplete="off" />
+        </label>
+        <label style="display:block;">
+          <span style="font-size:.875rem;font-weight:500;display:block;margin-bottom:4px;">Tagline <span class="hint">(shown below your brand in the nav)</span></span>
+          <input type="text" id="branding-tagline" value="" placeholder="e.g. Direct stays in Austin · No booking fees" maxlength="120" autocomplete="off" />
+        </label>
+      </div>
+
+      <div class="card-section" style="border-top:1px solid var(--border);margin-top:16px;padding-top:16px;">
         <div class="card-section-label">Site Theme</div>
         <div style="display:flex;flex-direction:column;gap:10px;margin-top:4px;">
           <label style="display:flex;align-items:center;gap:10px;cursor:pointer;">
@@ -999,7 +1171,7 @@
     </div>
 
     <!-- ── Custom Domain ── -->
-    <div class="section-label">Your Domain</div>
+    <div class="section-label" id="sec-domain">Your Domain</div>
     <div class="card">
       <div class="card-section">
         <div class="card-section-label">Connect a custom domain</div>
@@ -1036,8 +1208,13 @@
       </div>
     </div>
 
+    </div><!-- /page branding -->
+
+    <!-- PAGE: content (guide) -->
+    <div class="portal-page" data-page="content" style="display:none">
+
     <!-- ── Content Management ── -->
-    <div class="section-label">Local Guide</div>
+    <div class="section-label" id="sec-guide">Local Guide</div>
 
     <!-- Generate new article -->
     <div class="generate-card">
@@ -1086,8 +1263,42 @@
       </div>
     </div>
 
+    </div><!-- /page content guide -->
+
+    <!-- PAGE: analytics -->
+    <div class="portal-page" data-page="analytics" style="display:none">
+
+    <div class="section-label" id="sec-analytics">Analytics</div>
+
+    <!-- GA4 tag card -->
+    <div class="card">
+      <div class="card-section">
+        <div class="card-section-label">Your Google Analytics 4 ID</div>
+        <p class="about-host-note" style="margin-bottom:12px;">Paste your GA4 Measurement ID to track your site in your own Google Analytics account. <a href="https://support.google.com/analytics/answer/9304153" target="_blank" rel="noopener" style="color:var(--green);">How to find it →</a></p>
+
+
+        <div style="background:var(--cream);border:1.5px dashed var(--sand);border-radius:10px;padding:18px 20px;display:flex;align-items:flex-start;gap:14px;">
+          <div style="font-size:1.5rem;line-height:1;">🔒</div>
+          <div>
+            <div style="font-weight:600;margin-bottom:4px;">Available on Scale plan</div>
+            <p class="about-host-note">Upgrade to Scale to connect your own Google Analytics 4 property and see your site's traffic, conversions, and creator referrals in your own GA4 account.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card-section">
+        <div class="card-section-label">Kypier Platform Tag</div>
+        <p class="about-host-note">Your site always includes Kypier's platform analytics tag (<span style="font-family:monospace;font-size:.85rem;">GTM-PK8J459C</span>). This powers platform-wide insights and creator referral tracking — it cannot be removed.</p>
+      </div>
+    </div>
+
+    </div><!-- /page analytics -->
+
+    <!-- PAGE: payments -->
+    <div class="portal-page" data-page="payments" style="display:none">
+
     <!-- ── Payments ── -->
-    <div class="section-label">Payments</div>
+    <div class="section-label" id="sec-payments">Payments</div>
     <div class="card" id="payments-section">
       <div class="card-section">
 
@@ -1100,15 +1311,49 @@
       </div>
     </div>
 
-    <!-- ── Ads placeholder ── -->
-    <div class="section-label">Services</div>
-    <div class="ads-placeholder">
-      <div class="ads-badge">Coming soon</div>
-      <h3>Services for your property</h3>
-      <p>Cleaning, linen turnover, maintenance, photography and more.<br>We'll recommend trusted vendors in your city.</p>
+    </div><!-- /page payments -->
+
+    <!-- PAGE: billing -->
+    <div class="portal-page" data-page="billing" style="display:none">
+
+    <!-- ── Billing (Kypier subscription + credits) ── -->
+    <div class="section-label" id="sec-billing">Billing</div>
+
+    <!-- Usage credits card -->
+    <div class="card" id="credits-card">
+      <div class="card-section">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;">
+          <div>
+            <div class="card-section-label" style="margin-bottom:2px;">Usage credits</div>
+            <p style="font-size:.8rem;color:var(--muted);">Each agentic workflow run deducts credits from your balance.</p>
+          </div>
+          <div style="text-align:right;flex-shrink:0;margin-left:16px;">
+            <div id="credits-balance" style="font-size:2rem;font-weight:700;color:var(--green);line-height:1;">—</div>
+            <div style="font-size:.72rem;color:var(--muted);margin-top:2px;">credits remaining</div>
+          </div>
+        </div>
+        <div style="background:var(--sand);border-radius:8px;height:6px;overflow:hidden;margin-bottom:10px;">
+          <div id="credits-bar" style="height:100%;background:var(--green);border-radius:8px;width:0%;transition:width .4s;"></div>
+        </div>
+        <p id="credits-reset-note" style="font-size:.78rem;color:var(--muted);"></p>
+      </div>
+      <div class="card-section" id="credits-log-section">
+        <div class="card-section-label">Recent usage</div>
+        <div id="credits-log-list" style="font-size:.82rem;color:var(--muted);">Loading…</div>
+      </div>
+      <div class="card-section" style="text-align:center;padding:20px 24px;">
+        <div class="ads-badge">Coming soon</div>
+        <p style="font-size:.82rem;color:var(--muted);margin-top:6px;line-height:1.5;">Top-up packs and subscription plan upgrades will be available here.</p>
+      </div>
     </div>
 
-  </div><!-- /main -->
+    <!-- Services placeholder hidden until ready -->
+
+    </div><!-- /page billing -->
+
+    </div><!-- /main -->
+
+  </div><!-- /portal-shell -->
 
   <!-- ── Footer links ── -->
   <div class="manage-footer">
@@ -1126,6 +1371,35 @@
   <script>
   (function () {
 
+    // ── Page switching (sidenav / mobnav) ─────────────────────────
+    (function() {
+      var currentPage = 'listings';
+
+      function switchPage(page) {
+        currentPage = page;
+        // Show/hide page wrappers
+        document.querySelectorAll('.portal-page').forEach(function(el) {
+          el.style.display = el.dataset.page === page ? '' : 'none';
+        });
+        // Update nav active state
+        document.querySelectorAll('.sidenav-item, .mobnav-item').forEach(function(el) {
+          el.classList.toggle('active', el.dataset.section === page);
+        });
+        // Scroll content area to top
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+
+      document.querySelectorAll('.sidenav-item, .mobnav-item').forEach(function(el) {
+        el.addEventListener('click', function(ev) {
+          ev.preventDefault();
+          switchPage(el.dataset.section);
+        });
+      });
+
+      // Expose for use by other JS (e.g. deep-link to billing)
+      window.switchPortalPage = switchPage;
+    })();
+
     // ── Read session from magic link redirect ──────────────────────
     (function() {
       var hash = window.location.hash;
@@ -1142,8 +1416,116 @@
       window.location.href = 'https://kypier.com/manage-login?slug=karibu-trove';
     }
     var SLUG         = 'karibu-trove';
-    var MANAGE_TOKEN = 'ehfdvfmaaxu8';
+    var MANAGE_TOKEN = 'syfg92dqbx3y';
     var API          = 'https://kypier.com/manage';
+
+    // ── Credits — fetch status + log, render Billing page ─────────
+    (function() {
+      var AGENT_LABELS = {
+        'content-agent':       'Blog article',
+        'social-carousel':     'Social carousel',
+        'social-reel-script':  'Reel script',
+        'about-refine':        'About refine',
+        'listing-about-refine':'Listing about refine',
+        'validation-agent':    'Site validation',
+        'landing-page-agent':  'Landing page',
+        'event-agent':         'Event content',
+      };
+
+      function renderCredits(status) {
+        var balEl  = document.getElementById('credits-balance');
+        var barEl  = document.getElementById('credits-bar');
+        var noteEl = document.getElementById('credits-reset-note');
+        if (!balEl) return;
+
+        if (status.balance === null) {
+          balEl.textContent = '—';
+          noteEl.textContent = 'No credit record found.';
+          return;
+        }
+
+        var total = (status.balance || 0) + (status.topup_balance || 0);
+        var allowance = status.monthly_allowance || 0;
+        balEl.textContent = total;
+        balEl.style.color = total === 0 ? 'var(--red)' : 'var(--green)';
+
+        var pct = allowance > 0 ? Math.min(100, Math.round((total / allowance) * 100)) : 0;
+        barEl.style.width = pct + '%';
+        barEl.style.background = total === 0 ? 'var(--red)' : 'var(--green)';
+
+        var parts = [];
+        if (status.plan) parts.push(status.plan.charAt(0).toUpperCase() + status.plan.slice(1) + ' plan');
+        if (allowance) parts.push(allowance + ' credits/month');
+        if (status.reset_date) parts.push('Resets ' + status.reset_date);
+        noteEl.textContent = parts.join(' · ');
+
+        if (total === 0) {
+          var banner = document.getElementById('credits-out-banner');
+          if (!banner) {
+            banner = document.createElement('div');
+            banner.id = 'credits-out-banner';
+            banner.style.cssText = 'background:#FFF3F3;border:1.5px solid #FFCDD2;border-radius:8px;padding:12px 16px;font-size:.85rem;color:var(--red);font-weight:500;margin-bottom:16px;';
+            banner.textContent = 'You\'ve used all your credits. Upgrade to keep generating content.';
+            var card = document.getElementById('credits-card');
+            if (card) card.parentNode.insertBefore(banner, card);
+          }
+        }
+      }
+
+      function renderLog(entries) {
+        var listEl = document.getElementById('credits-log-list');
+        if (!listEl) return;
+        if (!entries || !entries.length) {
+          listEl.textContent = 'No usage yet.';
+          return;
+        }
+        var rows = entries.map(function(e) {
+          var d = new Date(e.triggered_at);
+          var date = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+          var time = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+          var agentLabel = AGENT_LABELS[e.agent] || e.agent;
+          return '<div style="display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--sand);">' +
+            '<div><span style="font-weight:600;color:var(--text);">' + agentLabel + '</span>' +
+            (e.label && e.label !== e.agent ? '<span style="color:var(--muted);margin-left:6px;font-size:.78rem;">' + e.label + '</span>' : '') +
+            '<div style="font-size:.75rem;color:var(--light);margin-top:2px;">' + date + ' ' + time + '</div></div>' +
+            '<div style="text-align:right;flex-shrink:0;margin-left:12px;">' +
+            '<span style="color:var(--red);font-weight:600;">−' + e.credits_used + '</span>' +
+            '<div style="font-size:.75rem;color:var(--light);">' + e.balance_after + ' left</div></div>' +
+            '</div>';
+        });
+        listEl.innerHTML = rows.join('');
+      }
+
+      function loadCredits() {
+        fetch(API + '/api/credits/status', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ slug: SLUG, session_token: SESSION_TOKEN }),
+        })
+        .then(function(r) { return r.json(); })
+        .then(function(d) { if (d.ok) renderCredits(d); })
+        .catch(function() {});
+
+        fetch(API + '/api/credits/log', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ slug: SLUG, session_token: SESSION_TOKEN }),
+        })
+        .then(function(r) { return r.json(); })
+        .then(function(d) { if (d.ok) renderLog(d.entries); })
+        .catch(function() {});
+      }
+
+      // Load immediately so it's ready when user navigates to Billing
+      loadCredits();
+
+      // Reload when user navigates to Billing page
+      var origSwitch = window.switchPortalPage;
+      window.switchPortalPage = function(page) {
+        origSwitch(page);
+        if (page === 'billing') loadCredits();
+      };
+    })();
 
     // ── Wire up Stripe buttons ─────────────────────────────────────
     var oauthBtn   = document.getElementById('stripe-oauth-btn');
@@ -1547,6 +1929,12 @@
             status.className = 'content-status ok';
             status.textContent = '✓ On it — a new article will appear on your site in a few minutes.';
             document.getElementById('content-context').value = '';
+          } else if (json.out_of_credits) {
+            status.className = 'content-status err';
+            status.textContent = json.error || 'No credits remaining.';
+            btn.disabled = true;
+            btn.title = 'No credits remaining — go to Billing to top up.';
+            if (window.switchPortalPage) window.switchPortalPage('billing');
           } else {
             status.className = 'content-status err';
             status.textContent = json.error || 'Something went wrong. Please try again.';
@@ -1556,8 +1944,10 @@
           status.textContent = 'Could not connect. Please try again.';
         }
 
-        btn.disabled = false;
-        btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> Generate article';
+        if (!btn.disabled) {
+          btn.disabled = false;
+          btn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> Generate article';
+        }
       });
     })();
 
@@ -1624,6 +2014,65 @@
       });
     });
 
+    // ── Social refine toggle ─────────────────────────────────────
+    document.querySelectorAll('.social-refine-toggle').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var idx   = btn.dataset.idx;
+        var dd    = document.getElementById('article-dd-' + idx);
+        var panel = document.getElementById('social-refine-panel-' + idx);
+        if (dd)    dd.classList.remove('open');
+        if (panel) panel.classList.toggle('open');
+      });
+    });
+
+    // ── Social refine submit ─────────────────────────────────────
+    document.querySelectorAll('.social-refine-submit').forEach(function(btn) {
+      btn.addEventListener('click', async function() {
+        var idx         = btn.dataset.idx;
+        var articleSlug = btn.dataset.slug;
+        var panel       = document.getElementById('social-refine-panel-' + idx);
+        var ta          = panel ? panel.querySelector('textarea') : null;
+        var status      = document.getElementById('social-refine-status-' + idx);
+        var instruction = ta ? ta.value.trim() : '';
+
+        if (!instruction) {
+          if (status) { status.className = 'content-status err'; status.textContent = 'Please describe what to change.'; }
+          return;
+        }
+
+        btn.disabled    = true;
+        btn.textContent = 'Sending…';
+
+        try {
+          var res  = await fetch(CONTENT_API + '/social', {
+            method:  'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body:    JSON.stringify({
+              slug:          SLUG,
+              session_token: SESSION_TOKEN,
+              article_slug:  articleSlug,
+              instruction:   instruction,
+            }),
+          });
+          var json = await res.json();
+          if (json.ok) {
+            if (status) { status.className = 'content-status ok'; status.textContent = '✓ Agent is updating — revised assets will appear in a few minutes.'; }
+            if (ta) ta.value = '';
+          } else if (json.out_of_credits) {
+            if (status) { status.className = 'content-status err'; status.textContent = json.error || 'No credits remaining.'; }
+            if (window.switchPortalPage) window.switchPortalPage('billing');
+          } else {
+            if (status) { status.className = 'content-status err'; status.textContent = json.error || 'Something went wrong.'; }
+          }
+        } catch (_) {
+          if (status) { status.className = 'content-status err'; status.textContent = 'Could not connect. Please try again.'; }
+        }
+
+        btn.disabled    = false;
+        btn.textContent = 'Send to agent →';
+      });
+    });
+
     // Refine submit
     document.querySelectorAll('.refine-submit').forEach(function(btn) {
       btn.addEventListener('click', async function() {
@@ -1676,6 +2125,53 @@
         btn.textContent = 'Send to agent →';
       });
     });
+
+    // ── About text refine ─────────────────────────────────────────
+    var aboutRefineToggle = document.getElementById('about-refine-toggle');
+    var aboutRefinePanel  = document.getElementById('about-refine-panel');
+    if (aboutRefineToggle && aboutRefinePanel) {
+      aboutRefineToggle.addEventListener('click', function() {
+        var open = aboutRefinePanel.classList.toggle('open');
+        aboutRefineToggle.textContent = open ? '✕ Close' : '✦ Refine';
+      });
+
+      var aboutRefineSubmit = document.getElementById('about-refine-submit');
+      if (aboutRefineSubmit) {
+        aboutRefineSubmit.addEventListener('click', async function() {
+          var ta     = document.getElementById('about-refine-input');
+          var status = document.getElementById('about-refine-status');
+          var instruction = (ta || {}).value?.trim() || '';
+          if (!instruction) {
+            if (status) { status.className = 'content-status err'; status.textContent = 'Tell the agent what to change first.'; }
+            return;
+          }
+          aboutRefineSubmit.disabled = true; aboutRefineSubmit.textContent = 'Sending…';
+          if (status) { status.className = 'content-status info'; status.textContent = 'Sending to agent…'; }
+
+          try {
+            var res  = await fetch(CONTENT_API + '/refine-about', {
+              method: 'POST', headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ slug: SLUG, session_token: SESSION_TOKEN, instruction }),
+            });
+            var json = await res.json();
+            if (json.ok) {
+              if (status) { status.className = 'content-status ok'; status.textContent = '✓ Agent is rewriting — updated text will appear in a few minutes.'; }
+              if (ta) ta.value = '';
+              BuildPoller.start();
+            } else if (json.out_of_credits) {
+              if (status) { status.className = 'content-status err'; status.textContent = json.error || 'No credits remaining.'; }
+              if (window.switchPortalPage) window.switchPortalPage('billing');
+            } else {
+              if (json.auth === false) { window.location.href = 'https://kypier.com/manage-login?slug=karibu-trove'; return; }
+              if (status) { status.className = 'content-status err'; status.textContent = json.error || 'Something went wrong.'; }
+            }
+          } catch(_) {
+            if (status) { status.className = 'content-status err'; status.textContent = 'Could not connect. Please try again.'; }
+          }
+          aboutRefineSubmit.disabled = false; aboutRefineSubmit.textContent = 'Send to agent →';
+        });
+      }
+    }
 
     // ── Reel script toggle ────────────────────────────────────────
     document.querySelectorAll('.reel-script-toggle').forEach(function(btn) {
@@ -2293,9 +2789,11 @@
         btn.textContent = 'Saving…';
         if (status) status.textContent = '';
 
-        var selectedTheme   = (document.querySelector('input[name="site-theme"]:checked') || {}).value || 'coastal-slate';
+        var selectedTheme    = (document.querySelector('input[name="site-theme"]:checked') || {}).value || 'coastal-slate';
         var selectedTemplate = (document.querySelector('input[name="template_version"]:checked') || {}).value || 'v1';
         var logoUrl          = (document.getElementById('branding-logo-url') || {}).value?.trim() || '';
+        var brandName        = (document.getElementById('branding-name') || {}).value?.trim() || '';
+        var brandTagline     = (document.getElementById('branding-tagline') || {}).value?.trim() || '';
 
         try {
           var res  = await fetch(API, {
@@ -2308,6 +2806,8 @@
               theme:            selectedTheme,
               template_version: selectedTemplate,
               logo_url:         logoUrl,
+              brand:            brandName,
+              tagline:          brandTagline,
             }),
           });
           var json = await res.json();
@@ -2325,6 +2825,99 @@
           errBan.style.display = 'block';
           btn.disabled    = false;
           btn.textContent = 'Save branding';
+        }
+      });
+    }
+
+    // ── GA4 analytics tag ───────────────────────────────────────
+    var saveGa4Btn   = document.getElementById('save-ga4-btn');
+    var removeGa4Btn = document.getElementById('remove-ga4-btn');
+    async function postGa4(ga4Id) {
+      var status = document.getElementById('save-ga4-status');
+      var errBan = document.getElementById('error-banner');
+      errBan.style.display = 'none';
+      if (status) status.textContent = '';
+      if (saveGa4Btn) { saveGa4Btn.disabled = true; saveGa4Btn.textContent = 'Saving…'; }
+      try {
+        var res  = await fetch(API, {
+          method:  'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            slug:                SLUG,
+            manage_token:        MANAGE_TOKEN,
+            session_token:       SESSION_TOKEN,
+            ga4_measurement_id:  ga4Id,
+          }),
+        });
+        var json = await res.json();
+        if (!json.ok) {
+          if (json.auth === false) { window.location.href = 'https://kypier.com/manage-login?slug=karibu-trove'; return; }
+          if (status) status.textContent = json.error || 'Something went wrong.';
+          if (saveGa4Btn) { saveGa4Btn.disabled = false; saveGa4Btn.textContent = 'Save'; }
+        } else {
+          showToast(ga4Id ? '✓ GA4 tag saved — site updating…' : '✓ GA4 tag removed — site updating…');
+          if (status) status.textContent = '';
+          BuildPoller.start();
+          if (saveGa4Btn) { saveGa4Btn.disabled = false; saveGa4Btn.textContent = 'Save'; }
+        }
+      } catch(e) {
+        errBan.textContent = 'Could not connect. Please try again.';
+        errBan.style.display = 'block';
+        if (saveGa4Btn) { saveGa4Btn.disabled = false; saveGa4Btn.textContent = 'Save'; }
+      }
+    }
+    if (saveGa4Btn) {
+      saveGa4Btn.addEventListener('click', function() {
+        var val = (document.getElementById('ga4-id-input') || {}).value?.trim() || '';
+        if (val && !/^G-[A-Z0-9]+$/.test(val)) {
+          var status = document.getElementById('save-ga4-status');
+          if (status) status.textContent = 'Invalid format — should look like G-XXXXXXXXXX';
+          return;
+        }
+        postGa4(val);
+      });
+    }
+    if (removeGa4Btn) {
+      removeGa4Btn.addEventListener('click', function() { postGa4(''); });
+    }
+
+    // ── Admin email change ──────────────────────────────────────
+    var changeEmailBtn = document.getElementById('change-email-btn');
+    if (changeEmailBtn) {
+      changeEmailBtn.addEventListener('click', async function() {
+        var input  = document.getElementById('admin-email-input');
+        var status = document.getElementById('change-email-status');
+        var errBan = document.getElementById('error-banner');
+        var newEmail = (input || {}).value?.trim() || '';
+        errBan.style.display = 'none';
+        if (status) status.textContent = '';
+        if (!newEmail) { if (status) status.textContent = 'Enter a new email address.'; return; }
+
+        changeEmailBtn.disabled = true; changeEmailBtn.textContent = 'Sending…';
+        try {
+          var res  = await fetch(API, {
+            method:  'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              slug:          SLUG,
+              manage_token:  MANAGE_TOKEN,
+              session_token: SESSION_TOKEN,
+              listing_action: { type: 'request_email_change', new_email: newEmail },
+            }),
+          });
+          var json = await res.json();
+          if (!json.ok) {
+            if (json.auth === false) { window.location.href = 'https://kypier.com/manage-login?slug=karibu-trove'; return; }
+            errBan.textContent = json.error || 'Something went wrong.';
+            errBan.style.display = 'block';
+          } else {
+            if (status) status.textContent = '✓ Check your current email to confirm.';
+          }
+        } catch(e) {
+          errBan.textContent = 'Could not connect. Please try again.';
+          errBan.style.display = 'block';
+        } finally {
+          changeEmailBtn.disabled = false; changeEmailBtn.textContent = 'Update email';
         }
       });
     }
