@@ -1052,10 +1052,11 @@ The remaining amount is to be paid 3 day(s) before arrival.</div>
           <div class="breakdown-row breakdown-row--total"><span>Total (direct)</span><strong id="bd-total"></strong></div>
         </div>
 
-        <button class="btn btn--primary btn--full" style="margin-top:.75rem;opacity:.5;cursor:not-allowed;" disabled>
-          Book direct
+        <button id="book-btn" class="btn btn--primary btn--full" style="margin-top:.75rem" disabled>
+          Select dates to continue
         </button>
-        <p style="text-align:center;font-size:.8rem;color:var(--text-muted);margin-top:8px;line-height:1.5;">Direct booking coming soon — contact host to reserve.</p>
+        <p style="text-align:center;font-size:.75rem;color:var(--text-muted);margin-top:5px;">🔒 Secure Checkout</p>
+        <p id="booking-error" class="booking-error" style="display:none"></p>
 
         <a id="contact-dates-btn" class="btn btn--outline btn--full" href="https://ig.me/m/stayeastaustin52" target="_blank" rel="noopener" style="margin-top:.5rem;text-align:center;display:none;">
           Request dates
