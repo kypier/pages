@@ -636,11 +636,21 @@ p  { color: var(--text-muted); line-height: 1.7; }
   .v2-room-grid { grid-template-columns:1fr; }
   .v2-compare-slots { flex-direction:column; }
 }
+.faq-list { display:flex; flex-direction:column; gap:.5rem; max-width:720px; }
+.faq-item { border:1.5px solid var(--border); border-radius:var(--radius-sm); overflow:hidden; }
+.faq-q { padding:1rem 1.25rem; font-size:.9375rem; font-weight:600; color:var(--text); cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center; }
+.faq-q::-webkit-details-marker { display:none; }
+.faq-q::after { content:'＋'; font-size:1.1rem; color:var(--text-muted); transition:transform .2s; flex-shrink:0; }
+details[open] .faq-q::after { content:'－'; }
+.faq-a { padding:.75rem 1.25rem 1rem; font-size:.875rem; color:var(--text-muted); line-height:1.65; border-top:1px solid var(--border); margin:0; }
   </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "LodgingBusiness",
+  "@type": [
+    "LodgingBusiness",
+    "VacationRental"
+  ],
   "name": "Karibu Trove",
   "description": "Book directly with Karibu Trove in Nairobi.",
   "url": "https://directbooking.kypier.com/h/karibu-trove/",
@@ -650,6 +660,89 @@ p  { color: var(--text-muted); line-height: 1.7; }
   },
   "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1618073186043694871/original/427f273b-7b13-4f3d-831d-88ce66fde22a.jpeg",
   "telephone": "+15127978671",
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -1.28987,
+    "longitude": 36.7813
+  },
+  "priceRange": "$60",
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Cleaning products",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Shampoo",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Body soap",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Hot water",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Shower gel",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Washer",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Dryer",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Bed linens",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Room-darkening shades",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Iron",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Drying rack for clothing",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Clothing storage: walk-in closet and closet",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "TV",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Children's playroom",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Heating",
+      "value": true
+    }
+  ],
   "containsPlace": [
     {
       "@type": "LodgingBusiness",
@@ -662,6 +755,46 @@ p  { color: var(--text-muted); line-height: 1.7; }
       "name": "2BR Luxury Apartments in Nairobi",
       "url": "https://directbooking.kypier.com/h/karibu-trove/listing/1618073186043694871.html",
       "image": "https://a0.muscache.com/im/pictures/hosting/Hosting-1618073186043694871/original/408565ff-353e-4f43-a2b3-53864c95cf8c.jpeg"
+    }
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does check-in work at Karibu Trove?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Karibu Trove offers self check-in. You'll receive a door code or keypad instructions by email before your arrival date. No need to coordinate in person."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is parking available near Karibu Trove?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — free street parking is available near the property. No permit required in most cases."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why book directly instead of through Airbnb?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Booking directly with Karibu Trove at $60/night avoids the 14–18% Airbnb service fee guests typically pay on top of the displayed rate. You also get a direct line to the host for any questions or requests."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are pets allowed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pets may be allowed at some rooms. Please contact Karibu Trove before booking to confirm."
+      }
     }
   ]
 }
@@ -766,6 +899,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <div class="v2-room-card__body">
               <div class="v2-room-card__name">1 BR</div>
+              <div class="v2-room-card__location">Nairobi · near Nairobi National Museum</div>
               <div class="v2-room-card__specs">1 bed · 1 bath · 2 guests</div>
               <div class="v2-amenity-chips">
                 <span class="v2-amenity-chip">Kitchen</span><span class="v2-amenity-chip">In-unit laundry</span>
@@ -799,6 +933,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <div class="v2-room-card__body">
               <div class="v2-room-card__name">2 BR</div>
+              <div class="v2-room-card__location">Nairobi · near Nairobi National Museum</div>
               <div class="v2-room-card__specs">2 bed · 2 bath · 4 guests</div>
               <div class="v2-amenity-chips">
                 <span class="v2-amenity-chip">Kitchen</span><span class="v2-amenity-chip">In-unit laundry</span>
@@ -864,18 +999,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
           <div class="guide-card__body">
             <div class="guide-card__name">Nairobi National Museum</div>
-            <div class="guide-card__desc">This essential museum showcases Kenya&#39;s natural history, wildlife, and cultural artifacts across multiple galleries, making it perfect for understanding the country&#39;s heritage before exploring further. Entry costs around 1,000 KES ($8 USD) and it&#39;s easily accessible by Uber from most neighbourhoods, with ample parking available on-site.</div>
+            <div class="guide-card__desc">This world-class museum showcases Kenya&#39;s natural history, art, and cultural heritage across multiple galleries, including the famous elephant tusks and paleontology exhibits. It&#39;s perfectly positioned for a 2–3 hour visit and costs around 800 KES ($6 USD) for entry, with easy Uber access from most neighbourhoods.</div>
           </div>
         </div>
         <div class="guide-card">
           <div class="guide-card__photo">
-            <img src="/h/karibu-trove/nbhd-assets/giraffe-centre.jpg" alt="Giraffe Centre" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="guide-card__icon" style="display:none">🌿</div>
+            <img src="/h/karibu-trove/nbhd-assets/karura-forest.jpg" alt="Karura Forest" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="guide-card__icon" style="display:none">🌿</div>
             
             <span class="guide-card__cat">Nature</span>
           </div>
           <div class="guide-card__body">
-            <div class="guide-card__name">Giraffe Centre</div>
-            <div class="guide-card__desc">Located just 20 minutes from central Nairobi, this sanctuary allows you to hand-feed endangered Rothschild giraffes at eye level—a unique African experience impossible to miss. Admission is approximately 2,000 KES ($15 USD), and Uber rides are reliable to this well-established attraction with dedicated visitor parking.</div>
+            <div class="guide-card__name">Karura Forest</div>
+            <div class="guide-card__desc">Just 15 minutes from central Nairobi, this 1,000-hectare urban forest offers hiking trails, waterfalls, and serene picnic spots perfect for a morning escape. Entry is 500 KES ($4 USD), and you can easily arrange a taxi or Uber to the main gate.</div>
+          </div>
+        </div>
+        <div class="guide-card">
+          <div class="guide-card__photo">
+            <img src="/h/karibu-trove/nbhd-assets/the-carnivore-restaurant.jpg" alt="The Carnivore Restaurant" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="guide-card__icon" style="display:none">🍽️</div>
+            
+            <span class="guide-card__cat">Food</span>
+          </div>
+          <div class="guide-card__body">
+            <div class="guide-card__name">The Carnivore Restaurant</div>
+            <div class="guide-card__desc">Kenya&#39;s iconic all-you-can-eat grilled meat restaurant serves exotic cuts (ostrich, crocodile, kudu) in a lively safari-lodge atmosphere that&#39;s a must-try Nairobi experience. Expect to spend 2,500–4,000 KES ($20–30 USD) per person, and secure parking and Uber drop-off are both available.</div>
           </div>
         </div>
         <div class="guide-card">
@@ -886,31 +1032,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
           <div class="guide-card__body">
             <div class="guide-card__name">Westgate Shopping Mall</div>
-            <div class="guide-card__desc">This modern, secure shopping centre in Westlands neighbourhood offers international brands, local boutiques, restaurants, and a cinema all in one climate-controlled space. It&#39;s the safest and most convenient shopping option for visitors, with underground parking and easy Uber access.</div>
+            <div class="guide-card__desc">This premier shopping destination features international brands, local boutiques, a food court, and a cinema—ideal for a rainy afternoon or last-minute shopping. It&#39;s easily accessible by Uber and has secure underground parking; most stores open at 9 AM and close at 9 PM.</div>
           </div>
         </div>
         <div class="guide-card">
           <div class="guide-card__photo">
-            <img src="/h/karibu-trove/nbhd-assets/carnivore-restaurant.jpg" alt="Carnivore Restaurant" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="guide-card__icon" style="display:none">🍽️</div>
-            
-            <span class="guide-card__cat">Food</span>
-          </div>
-          <div class="guide-card__body">
-            <div class="guide-card__name">Carnivore Restaurant</div>
-            <div class="guide-card__desc">This iconic Nairobi institution serves an all-you-can-eat Brazilian-style meat feast featuring game meats like kudu, ostrich, and crocodile—a quintessential Kenyan fine-dining experience. Expect to spend 3,500–5,000 KES ($27–38 USD) per person, and it&#39;s a 15-minute Uber ride from downtown with ample parking.</div>
-          </div>
-        </div>
-        <div class="guide-card">
-          <div class="guide-card__photo">
-            <img src="/h/karibu-trove/nbhd-assets/sarova-stanley-hotel-rooftop-grill-bar.jpg" alt="Sarova Stanley Hotel Rooftop Grill &amp; Bar" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="guide-card__icon" style="display:none">🍸</div>
+            <img src="/h/karibu-trove/nbhd-assets/brew-bistro.jpg" alt="Brew Bistro" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="guide-card__icon" style="display:none">🍸</div>
             
             <span class="guide-card__cat">Nightlife</span>
           </div>
           <div class="guide-card__body">
-            <div class="guide-card__name">Sarova Stanley Hotel Rooftop Grill &amp; Bar</div>
-            <div class="guide-card__desc">This historic hotel&#39;s rooftop bar offers stunning views of central Nairobi&#39;s skyline, quality cocktails, and a sophisticated atmosphere favored by both tourists and locals. Located in the city centre with reliable security and valet parking, it&#39;s an ideal evening destination accessible within minutes by Uber, with cocktails ranging from 800–1,500 KES ($6–11 USD).</div>
+            <div class="guide-card__name">Brew Bistro</div>
+            <div class="guide-card__desc">A trendy rooftop bar and restaurant in Westlands serving craft cocktails, local beers, and contemporary cuisine with views of Nairobi&#39;s skyline at night. Cocktails range from 600–1,200 KES ($5–9 USD), and it&#39;s centrally located with straightforward Uber access and street parking nearby.</div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ───────────────────────────────────────────────────── -->
+  <section class="section">
+    <div class="container">
+      <div class="section__header">
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary class="faq-q">How does check-in work at Karibu Trove?</summary>
+          <p class="faq-a">Karibu Trove offers self check-in. You&#39;ll receive a door code or keypad instructions by email before your arrival date. No need to coordinate in person.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Is parking available near Karibu Trove?</summary>
+          <p class="faq-a">Yes — free street parking is available near the property. No permit required in most cases.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Why book directly instead of through Airbnb?</summary>
+          <p class="faq-a">Booking directly with Karibu Trove at $60&#x2F;night avoids the 14–18% Airbnb service fee guests typically pay on top of the displayed rate. You also get a direct line to the host for any questions or requests.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Are pets allowed?</summary>
+          <p class="faq-a">Pets may be allowed at some rooms. Please contact Karibu Trove before booking to confirm.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -919,7 +1081,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="section section--dark">
     <div class="container"><div class="about">
       <h2>About Karibu Trove</h2>
-      <p class="mt-2">Karibu Trove offers thoughtfully designed short-term rentals in Nairobi that combine comfort with convenience. Each property is equipped with essentials like premium shampoo, body soap, and hot water to ensure a seamless stay, allowing you to settle in without worrying about the details. When you book direct through Karibu Trove, you gain access to better rates and transparent pricing—avoiding the markup fees that come with third-party platforms. Whether you&#39;re planning a business trip or exploring Nairobi&#39;s vibrant neighborhoods, our Nairobi vacation rental options cater to travelers who value quality accommodations and genuine local hospitality. Skip the middleman and experience the difference that direct booking brings to your next getaway.</p>
+      <p class="mt-2">Karibu Trove offers thoughtfully designed short-term rentals in Nairobi that prioritize comfort and convenience for travelers seeking authentic local experiences. Each property is equipped with essential amenities including premium shampoo, body soap, and hot water to ensure a refreshing stay after exploring the city. When you book direct with Karibu Trove, you&#39;ll save significantly on Airbnb fees while gaining access to personalized support from our local team. Whether you&#39;re planning a business trip or leisure getaway, our Nairobi vacation rental options blend modern comfort with genuine hospitality. Discover why guests choose to book direct and experience the difference of staying with a property management company that knows Nairobi intimately.</p>
     </div></div>
   </section>
 
@@ -979,7 +1141,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </footer>
 
   <!-- ── Room data + JS ────────────────────────────────────────── -->
-  <script>window.ROOMS = [{"id":"1618301158226895857","room_name":"1 BR","room_type_label":"1 BR","shared_bath":false,"photo_url":"https://a0.muscache.com/im/pictures/hosting/Hosting-1618073186043694871/original/427f273b-7b13-4f3d-831d-88ce66fde22a.jpeg","bedrooms":1,"beds":1,"bathrooms":1,"max_guests":2,"nightly_rate":60,"currency_symbol":"$","standout_amenities":["Kitchen","In-unit laundry"],"bed_size_text":"1 bed","detail_path":"https://directbooking.kypier.com/h/karibu-trove/listing/1618301158226895857.html","blocked_dates_csv":"","is_multi_room_ctx":true},{"id":"1618073186043694871","room_name":"2 BR","room_type_label":"2 BR","shared_bath":false,"photo_url":"https://a0.muscache.com/im/pictures/hosting/Hosting-1618073186043694871/original/408565ff-353e-4f43-a2b3-53864c95cf8c.jpeg","bedrooms":2,"beds":2,"bathrooms":2,"max_guests":4,"nightly_rate":60,"currency_symbol":"$","standout_amenities":["Kitchen","In-unit laundry"],"bed_size_text":"2 beds","detail_path":"https://directbooking.kypier.com/h/karibu-trove/listing/1618073186043694871.html","blocked_dates_csv":"","is_multi_room_ctx":true}];</script>
+  <script>window.ROOMS = [{"id":"1618301158226895857","room_name":"1 BR","room_type_label":"1 BR","shared_bath":false,"photo_url":"https://a0.muscache.com/im/pictures/hosting/Hosting-1618073186043694871/original/427f273b-7b13-4f3d-831d-88ce66fde22a.jpeg","bedrooms":1,"beds":1,"bathrooms":1,"max_guests":2,"nightly_rate":60,"currency_symbol":"$","standout_amenities":["Kitchen","In-unit laundry"],"bed_size_text":"1 bed","detail_path":"https://directbooking.kypier.com/h/karibu-trove/listing/1618301158226895857.html","blocked_dates_csv":"","is_multi_room_ctx":true,"neighbourhood_context":"Nairobi · near Nairobi National Museum","has_neighbourhood_context":true,"lat":-1.28987,"lng":36.7813},{"id":"1618073186043694871","room_name":"2 BR","room_type_label":"2 BR","shared_bath":false,"photo_url":"https://a0.muscache.com/im/pictures/hosting/Hosting-1618073186043694871/original/408565ff-353e-4f43-a2b3-53864c95cf8c.jpeg","bedrooms":2,"beds":2,"bathrooms":2,"max_guests":4,"nightly_rate":60,"currency_symbol":"$","standout_amenities":["Kitchen","In-unit laundry"],"bed_size_text":"2 beds","detail_path":"https://directbooking.kypier.com/h/karibu-trove/listing/1618073186043694871.html","blocked_dates_csv":"","is_multi_room_ctx":true,"neighbourhood_context":"Nairobi · near Nairobi National Museum","has_neighbourhood_context":true,"lat":-1.2904067344917731,"lng":36.78201148504628}];</script>
   <script>
   (function () {
     var ROOMS = window.ROOMS || [];
