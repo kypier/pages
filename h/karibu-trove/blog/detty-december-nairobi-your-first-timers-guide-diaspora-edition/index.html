@@ -837,6 +837,37 @@ p  { color: var(--text-muted); line-height: 1.7; }
       line-height: 1.3;
       margin: 0;
     }
+
+    /* Back nav */
+    .article-back-nav {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 14px 20px 0;
+    }
+    .article-back-nav a {
+      font-size: .825rem;
+      font-weight: 500;
+      color: var(--primary);
+    }
+    .article-back-nav a:hover { text-decoration: underline; }
+
+    /* CTA button row — responsive */
+    .article-cta__buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .625rem;
+    }
+    @media (max-width: 540px) {
+      .article-cta__buttons .btn {
+        width: 100%;
+        justify-content: center;
+        white-space: normal;
+        text-align: center;
+        line-height: 1.35;
+        height: auto;
+        padding: 12px 18px;
+      }
+    }
   </style>
   <link rel="icon" type="image/jpeg" href="https://directbooking.kypier.com/h/karibu-trove/assets/kypier-icon.jpg">
   <!-- Kypier Analytics -->
@@ -873,9 +904,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <!-- ── Breadcrumb ───────────────────────────────────────────── -->
   <div class="breadcrumb">
-    <span><a href="../../">Home</a></span>
-    <span><a href="../">Local Guide</a></span>
+    <span><a href="https://directbooking.kypier.com/h/karibu-trove/">Home</a></span>
+    <span><a href="https://directbooking.kypier.com/h/karibu-trove/blog/">Local Guide</a></span>
     <span>Detty December Nairobi: Your First-Timer&#39;s Guide (Diaspora Edition)</span>
+  </div>
+
+  <!-- ── Back nav ─────────────────────────────────────────────── -->
+  <div class="article-back-nav">
+    <a href="https://directbooking.kypier.com/h/karibu-trove/blog/">← More local guides</a>
   </div>
 
   <!-- ── Hero image ───────────────────────────────────────────── -->
