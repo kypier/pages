@@ -758,6 +758,13 @@ p  { color: var(--text-muted); line-height: 1.7; }
     .article-body li {
       margin-bottom: 6px;
     }
+    /* Inline anchors — always underlined to signal clickability */
+    .article-body a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .article-body a:hover { opacity: .8; }
 
     /* CTA block */
     .article-cta {
@@ -946,7 +953,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="article-cta__inner">
       <div class="article-cta__headline">Staying in Nairobi?</div>
       <p class="article-cta__body">Karibu Trove has apartments in the area — book directly for the best rate.</p>
-      <a class="btn btn--primary" href="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;">See availability →</a>
+      <div class="article-cta__buttons">
+        <a class="btn btn--primary" href="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;">See availability →</a>
+      </div>
     </div>
   </div>
 

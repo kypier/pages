@@ -758,6 +758,13 @@ p  { color: var(--text-muted); line-height: 1.7; }
     .article-body li {
       margin-bottom: 6px;
     }
+    /* Inline anchors — always underlined to signal clickability */
+    .article-body a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .article-body a:hover { opacity: .8; }
 
     /* CTA block */
     .article-cta {
@@ -954,9 +961,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h2>What Is the Local Take on New Year's Eve From Kilimani?</h2>
 <p>Kilimani regulars know that leaving for your venue by 9 pm avoids the worst of the traffic bottleneck that hits Nairobi roads between 10 pm and midnight. Plan to arrive early, settle in, and let the countdown come to you rather than scrambling through gridlock at 11:45. Getting back is easier than getting there: ride-hail queues clear faster after 1 am once the first wave of departures is done. Keep your phone charged, have both Uber and Bolt installed as backup, and share your location with someone you trust.</p>
 
-<div class="cta-inline"><strong>Coming for New Year's Eve in Nairobi?</strong> Karibu Trove apartments in Kilimani start from $60/night, a fraction of what downtown hotels charge on 31 December. Book direct and keep more in your pocket for the night itself. Check availability for the <a href="https://directbooking.kypier.com/h/karibu-trove/listing/1618301158226895857.html">1BR Rooftop Apartment in Nairobi</a> or book Karibu Trove's <a href="https://directbooking.kypier.com/h/karibu-trove/listing/1618073186043694871.html">2BR Luxury Apartment in Kilimani direct</a> before dates fill up.</div>
+<div class="cta-inline"><strong>Coming for New Year's Eve in Nairobi?</strong> Karibu Trove apartments in Kilimani start from $60/night, a fraction of what downtown hotels charge on 31 December. Book direct and keep more in your pocket for the night itself. Check availability for the <a href="https://directbooking.kypier.com/h/karibu-trove/h/karibu-trove/listing/1618301158226895857.html">1BR Rooftop Apartment in Nairobi</a> or book Karibu Trove's <a href="https://directbooking.kypier.com/h/karibu-trove/h/karibu-trove/listing/1618073186043694871.html">2BR Luxury Apartment in Kilimani direct</a> before dates fill up.</div>
 
-<p class="blog-back"><a href="https://directbooking.kypier.com/h/karibu-trove/blog/">← More local guides</a></p>
+
   </div>
 
   <!-- ── CTA block ────────────────────────────────────────────── -->
@@ -964,7 +971,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="article-cta__inner">
       <div class="article-cta__headline">Staying in Kilimani?</div>
       <p class="article-cta__body">Karibu Trove has apartments in the area — from $60&#x2F;USD per night — book directly for the best rate.</p>
-      <a class="btn btn--primary" href="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;">Book Karibu Trove in Kilimani direct →</a>
+      <div class="article-cta__buttons">
+        <a class="btn btn--primary" href="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;">Book Karibu Trove in Kilimani direct →</a>
+      </div>
     </div>
   </div>
 
