@@ -8,14 +8,14 @@
   <meta property="og:title" content="1 BR · Kilimani — Karibu Trove in Nairobi | Direct Booking">
   <meta property="og:description" content="1 bed · 1 bath · Sleeps 2. Book directly with Karibu Trove in Nairobi and save on fees. Karibu! Step into luxury at Alina Harbour, where sophistication meets comfort. T">
   <meta property="og:image" content="https:&#x2F;&#x2F;a0.muscache.com&#x2F;im&#x2F;pictures&#x2F;hosting&#x2F;Hosting-1618073186043694871&#x2F;original&#x2F;427f273b-7b13-4f3d-831d-88ce66fde22a.jpeg">
-  <meta property="og:url" content="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;listing&#x2F;1618301158226895857.html">
-  <link rel="canonical" href="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;listing&#x2F;1618301158226895857.html">
+  <meta property="og:url" content="https:&#x2F;&#x2F;kaributrove.com&#x2F;listing&#x2F;1618301158226895857.html">
+  <link rel="canonical" href="https:&#x2F;&#x2F;kaributrove.com&#x2F;listing&#x2F;1618301158226895857.html">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
-  <link rel="icon" type="image/jpeg" href="https://directbooking.kypier.com/h/karibu-trove/assets/kypier-icon.jpg">
+  <link rel="icon" type="image/jpeg" href="https://kaributrove.com/assets/kypier-icon.jpg">
   <style>
 /* ============================================================
    Kypier — Generator CSS
@@ -612,7 +612,7 @@ p  { color: var(--text-muted); line-height: 1.7; }
   "@type": "LodgingBusiness",
   "name": "1BR Rooftop Apartments in Nairobi",
   "description": "Karibu! Step into luxury at Alina Harbour, where sophistication meets comfort. This exquisite 1-bedroom rooftop haven offers the perfect blend of style and convenience in vibrant Nairobi. Wake up to city views. Premium amenities, modern design, and impeccable attention to detail ensure an unforgettable stay. Ideal for discerning travelers who appreciate the finer things. Your Nairobi luxury experience begins here.<br /><br /><b>The space</b><br />✅ LIVING ROOM<br />Open-plan lounge with floor-to-ceiling windows and sweeping 17th-floor city views. Smart TV with comfortable sofa seating and a dedicated workspace with fast WiFi.<br /><br />✅ BEDROOM<br />Luxurious king-size bed with hotel-quality linens and blackout curtains for a perfect night's sleep. Wake up to the Nairobi skyline right outside your window. Ample wardrobe storage and bedside lighting.<br /><br />✅ KITCHEN<br />Fully equipped with cooker, oven, fridge/freezer, microwave, kettle. Complimentary coffee, tea and sugar provided on arrival.<br /><br />✅ BATHROOM<br />Modern bathroom with instant hot shower, soft fresh towels and quality toiletries.<br /><br />✅ ROOFTOP & BALCONY<br />At 17 floors up, this is the best seat in Kilimani. Sip your morning coffee or watch the Nairobi sunset stretch across the skyline — a view that never gets old.<br /><br />✅ BUILDING AMENITIES<br />🏊 Swimming pool<br />💪 Fully equipped gym<br />🚗 Free secure parking<br />⚡ Backup power<br />🛡 24/7 manned security<br />🔐 Smart self check-in<br /><br />NEARBY -  KILIMANI NEIGHBOURHOOD<br />✔️ Yaya Centre<br />✔️ Junction Mall<br />✔️ Java House / Artcaffé<br />✔️ JKIA Airport<br />✔️ Nairobi CBD<br />✔️ Nairobi National Park<br />✔️ Giraffe Centre<br /><br /><b>Other things to note</b><br />LONG STAYS (7+ nights)<br />We love longer guests! Reach out before booking and we'll discuss:<br />+ Weekly cleaning with fresh linen & towel change<br />+ Discounted rates for extended stays",
-  "url": "https://directbooking.kypier.com/h/karibu-trove/listing/1618301158226895857.html",
+  "url": "https://kaributrove.com/listing/1618301158226895857.html",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Nairobi"
@@ -1057,10 +1057,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="breakdown-row breakdown-row--total"><span>Total (direct)</span><strong id="bd-total"></strong></div>
         </div>
 
-        <button class="btn btn--primary btn--full" style="margin-top:.75rem;opacity:.5;cursor:not-allowed;" disabled>
-          Book direct
+        <button id="book-btn" class="btn btn--primary btn--full" style="margin-top:.75rem" disabled>
+          Select dates to continue
         </button>
-        <p style="text-align:center;font-size:.8rem;color:var(--text-muted);margin-top:8px;line-height:1.5;">Direct booking coming soon — contact host to reserve.</p>
+        <p style="text-align:center;font-size:.75rem;color:var(--text-muted);margin-top:5px;">🔒 Secure Checkout</p>
+        <p id="booking-error" class="booking-error" style="display:none"></p>
 
         <a id="contact-dates-btn" class="btn btn--outline btn--full" href="https://ig.me/m/go_with_trove" target="_blank" rel="noopener" style="margin-top:.5rem;text-align:center;display:none;">
           Request dates
@@ -1194,7 +1195,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="footer__brand">
         <h3>Karibu Trove</h3>
         <p>Karibu Trove · Nairobi apartments, booked securely direct.</p>
-        <p class="footer__power">Powered by <a href="https://kypier.com/start" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;vertical-align:middle;margin-left:6px;"><img src="https://directbooking.kypier.com/h/karibu-trove/assets/kypier-wordmark.jpg" alt="Kypier" style="height:28px;width:auto;object-fit:contain;"></a></p>
+        <p class="footer__power">Powered by <a href="https://kypier.com/start" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;vertical-align:middle;margin-left:6px;"><img src="https://kaributrove.com/assets/kypier-wordmark.jpg" alt="Kypier" style="height:28px;width:auto;object-fit:contain;"></a></p>
       </div>
       <a class="btn btn--outline" href="https://ig.me/m/go_with_trove" target="_blank" rel="noopener" style="border-color:rgba(255,255,255,.4);color:#fff;">Book direct →</a>
     </div>

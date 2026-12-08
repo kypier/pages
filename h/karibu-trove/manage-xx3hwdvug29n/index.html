@@ -748,7 +748,7 @@
   <!-- ── Top nav ── -->
   <nav class="nav">
     <img src="../assets/kypier-wordmark.jpg" alt="Kypier" style="height:32px;width:auto;object-fit:contain;">
-    <a class="nav-view" href="https://directbooking.kypier.com/h/karibu-trove/" target="_blank" rel="noopener">
+    <a class="nav-view" href="https://kaributrove.com/" target="_blank" rel="noopener">
       View your site ↗
     </a>
   </nav>
@@ -912,7 +912,7 @@
 
           <div class="ical-outbound">
             <div class="ical-section-label" style="margin-top:14px;">Your outbound calendar</div>
-            <div class="ical-outbound-url" id="ical-url-1618301158226895857">https://directbooking.kypier.com/h/karibu-trove/listing/1618301158226895857.ics</div>
+            <div class="ical-outbound-url" id="ical-url-1618301158226895857">https://kaributrove.com/listing/1618301158226895857.ics</div>
             <button class="btn-ghost ical-copy-btn" data-listing-id="1618301158226895857" style="margin-top:6px;font-size:.8rem;">Copy link</button>
             <p style="font-size:.75rem;color:var(--muted);margin-top:6px;line-height:1.5;">Import this URL into Airbnb, VRBO, or Booking.com to keep them in sync. Updates every time a date is blocked.</p>
           </div>
@@ -995,7 +995,7 @@
 
           <div class="ical-outbound">
             <div class="ical-section-label" style="margin-top:14px;">Your outbound calendar</div>
-            <div class="ical-outbound-url" id="ical-url-1618073186043694871">https://directbooking.kypier.com/h/karibu-trove/listing/1618073186043694871.ics</div>
+            <div class="ical-outbound-url" id="ical-url-1618073186043694871">https://kaributrove.com/listing/1618073186043694871.ics</div>
             <button class="btn-ghost ical-copy-btn" data-listing-id="1618073186043694871" style="margin-top:6px;font-size:.8rem;">Copy link</button>
             <p style="font-size:.75rem;color:var(--muted);margin-top:6px;line-height:1.5;">Import this URL into Airbnb, VRBO, or Booking.com to keep them in sync. Updates every time a date is blocked.</p>
           </div>
@@ -1189,18 +1189,24 @@
         <div class="card-section-label">Connect a custom domain</div>
         <p class="about-host-note">Replace <code>pages.kypier.com/h/karibu-trove/</code> with your own domain so guests go directly to <strong>yourdomain.com</strong>.</p>
 
+        <div class="dns-connected" style="display:flex;align-items:center;gap:12px;">
+          <span>✓ Connected: kaributrove.com</span>
+          <button type="button" id="remove-domain-btn" style="font-size:.75rem;padding:3px 10px;background:none;border:1px solid var(--red);color:var(--red);border-radius:4px;cursor:pointer;line-height:1.4;">Remove</button>
+        </div>
+        <div id="remove-domain-status" style="font-size:.8rem;margin-top:6px;"></div>
+        <p style="font-size:.8rem;color:var(--muted);margin-top:10px;">To change your domain, enter a new one below and validate it.</p>
 
-        <div style="margin-top:0">
+        <div style="margin-top:12px">
           <label for="custom-domain-input">Domain <span class="hint">e.g. staysbyjo.com</span></label>
           <div class="domain-input-row">
             <input type="text" id="custom-domain-input" placeholder="yourdomain.com"
-              value="" autocomplete="off" autocapitalize="none" spellcheck="false" />
+              value="kaributrove.com" autocomplete="off" autocapitalize="none" spellcheck="false" />
             <button type="button" class="validate-btn" id="validate-domain-btn">Validate DNS</button>
           </div>
           <div class="domain-status" id="domain-status"></div>
         </div>
 
-        <div class="dns-steps" id="dns-steps" style="display:block">
+        <div class="dns-steps" id="dns-steps" style="display:none">
           <strong>How to point your domain here:</strong>
           <ol>
             <li>Add your domain to <a href="https://cloudflare.com" target="_blank" rel="noopener">Cloudflare</a> (free plan). They will give you two nameserver addresses.</li>
@@ -1244,7 +1250,7 @@
     <!-- Existing articles -->
     <div class="card">
       <div class="card-section" style="padding-bottom:4px;">
-        <div class="card-section-label">Published articles · <a href="https://directbooking.kypier.com/h/karibu-trove/blog/" target="_blank" rel="noopener" style="font-size:.75rem;color:var(--green);font-weight:600;text-decoration:none;">View all →</a></div>
+        <div class="card-section-label">Published articles · <a href="https://kaributrove.com/blog/" target="_blank" rel="noopener" style="font-size:.75rem;color:var(--green);font-weight:600;text-decoration:none;">View all →</a></div>
         <div class="article-row" id="article-row-0">
           <img class="article-thumb" src="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;blog&#x2F;assets&#x2F;new-years-eve-in-nairobi-what-to-do-from-kilimani.jpg" alt="New Year&#39;s Eve in Nairobi: What to Do from Kilimani">
           
@@ -1255,7 +1261,7 @@
           <div class="article-actions">
             <button class="article-kebab" data-idx="0" aria-label="Article actions">···</button>
             <div class="article-dropdown" id="article-dd-0">
-              <a href="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;blog&#x2F;new-years-eve-in-nairobi-what-to-do-from-kilimani&#x2F;" target="_blank" rel="noopener">View →</a>
+              <a href="https:&#x2F;&#x2F;kaributrove.com&#x2F;blog&#x2F;new-years-eve-in-nairobi-what-to-do-from-kilimani&#x2F;" target="_blank" rel="noopener">View →</a>
               <button class="refine-toggle" data-idx="0" data-slug="new-years-eve-in-nairobi-what-to-do-from-kilimani" data-title="New Year&#39;s Eve in Nairobi: What to Do from Kilimani">Refine</button>
               <button class="dd-locked" disabled title="Available on Scale plan">Generate social assets 🔒</button>
               <button class="dd-delete article-delete-btn" data-idx="0" data-slug="new-years-eve-in-nairobi-what-to-do-from-kilimani" data-title="New Year&#39;s Eve in Nairobi: What to Do from Kilimani">Delete</button>
@@ -1282,7 +1288,7 @@
           <div class="article-actions">
             <button class="article-kebab" data-idx="1" aria-label="Article actions">···</button>
             <div class="article-dropdown" id="article-dd-1">
-              <a href="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;blog&#x2F;detty-december-nairobi-your-first-timers-guide-diaspora-edition&#x2F;" target="_blank" rel="noopener">View →</a>
+              <a href="https:&#x2F;&#x2F;kaributrove.com&#x2F;blog&#x2F;detty-december-nairobi-your-first-timers-guide-diaspora-edition&#x2F;" target="_blank" rel="noopener">View →</a>
               <button class="refine-toggle" data-idx="1" data-slug="detty-december-nairobi-your-first-timers-guide-diaspora-edition" data-title="Detty December Nairobi: Your First-Timer&#39;s Guide (Diaspora Edition)">Refine</button>
               <button class="dd-locked" disabled title="Available on Scale plan">Generate social assets 🔒</button>
               <button class="dd-delete article-delete-btn" data-idx="1" data-slug="detty-december-nairobi-your-first-timers-guide-diaspora-edition" data-title="Detty December Nairobi: Your First-Timer&#39;s Guide (Diaspora Edition)">Delete</button>
@@ -1309,7 +1315,7 @@
           <div class="article-actions">
             <button class="article-kebab" data-idx="2" aria-label="Article actions">···</button>
             <div class="article-dropdown" id="article-dd-2">
-              <a href="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;blog&#x2F;christmas-in-nairobi-a-locals-picks&#x2F;" target="_blank" rel="noopener">View →</a>
+              <a href="https:&#x2F;&#x2F;kaributrove.com&#x2F;blog&#x2F;christmas-in-nairobi-a-locals-picks&#x2F;" target="_blank" rel="noopener">View →</a>
               <button class="refine-toggle" data-idx="2" data-slug="christmas-in-nairobi-a-locals-picks" data-title="Christmas in Nairobi: A Local&#39;s Picks">Refine</button>
               <button class="dd-locked" disabled title="Available on Scale plan">Refine social assets 🔒</button>
               <button class="dd-delete article-delete-btn" data-idx="2" data-slug="christmas-in-nairobi-a-locals-picks" data-title="Christmas in Nairobi: A Local&#39;s Picks">Delete</button>
@@ -1338,8 +1344,8 @@
             Social assets ready · 6 slides
           </div>
           <div class="social-links">
-            <a class="btn-ghost" href="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;social&#x2F;christmas-in-nairobi-a-locals-picks&#x2F;carousel&#x2F;" target="_blank" rel="noopener">View slides →</a>
-            <a class="btn-ghost" href="https:&#x2F;&#x2F;directbooking.kypier.com&#x2F;h&#x2F;karibu-trove&#x2F;social&#x2F;christmas-in-nairobi-a-locals-picks&#x2F;carousel&#x2F;caption.txt" download>⬇ Caption</a>
+            <a class="btn-ghost" href="https:&#x2F;&#x2F;kaributrove.com&#x2F;social&#x2F;christmas-in-nairobi-a-locals-picks&#x2F;carousel&#x2F;" target="_blank" rel="noopener">View slides →</a>
+            <a class="btn-ghost" href="https:&#x2F;&#x2F;kaributrove.com&#x2F;social&#x2F;christmas-in-nairobi-a-locals-picks&#x2F;carousel&#x2F;caption.txt" download>⬇ Caption</a>
             
           </div>
           <p style="font-size:.75rem;color:var(--muted);margin-top:8px;">Paste <code>caption.txt</code> when posting — it includes hashtags and your booking link.</p>
@@ -1430,11 +1436,10 @@ Add music via Instagram or CapCut before posting.</textarea>
     <div class="card" id="payments-section">
       <div class="card-section">
 
+        <!-- State D: Live -->
+        <p style="color:var(--green);font-weight:600;">✓ Payments active</p>
+        <p class="about-host-note" style="margin-top:6px;">Account ···FdoqAS · <a href="https://dashboard.stripe.com" target="_blank" rel="noopener">Stripe dashboard →</a></p>
 
-        <!-- State A: Not connected -->
-        <p style="font-size:.875rem;color:var(--muted);margin-bottom:16px;line-height:1.5;">Connect your Stripe account to start accepting direct bookings from guests.</p>
-        <a href="#" id="stripe-oauth-btn" class="save-btn" style="display:inline-block;text-decoration:none;font-size:.9rem;padding:10px 20px;">Connect your Stripe account →</a>
-        <p style="margin-top:10px;font-size:.85rem;color:var(--muted);">New to Stripe? <a href="#" id="stripe-express-btn">Create an account instead →</a></p>
 
       </div>
     </div>
@@ -1665,12 +1670,43 @@ Add music via Instagram or CapCut before posting.</textarea>
     if (window.location.hash === '#stripe-complete') {
       var paymentsSection = document.getElementById('payments-section');
       if (paymentsSection) paymentsSection.scrollIntoView({ behavior: 'smooth' });
+
+      // Sync status with Stripe and update the payments card live
+      (function syncStripeStatus() {
+        var cardSection = paymentsSection && paymentsSection.querySelector('.card-section');
+        if (cardSection) {
+          cardSection.innerHTML = '<p style="font-size:.875rem;color:var(--muted);">Checking Stripe account status…</p>';
+        }
+        fetch('https://kypier.com/connect/sync-status', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ slug: SLUG, session_token: SESSION_TOKEN || '' }),
+        })
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          if (!cardSection) return;
+          if (data.ok && data.charges_enabled) {
+            cardSection.innerHTML =
+              '<p style="color:var(--green);font-weight:600;">✓ Payments active</p>' +
+              '<p class="about-host-note" style="margin-top:6px;"><a href="https://dashboard.stripe.com" target="_blank" rel="noopener">Open Stripe dashboard →</a></p>';
+          } else {
+            cardSection.innerHTML =
+              '<p style="font-size:.875rem;color:var(--muted);margin-bottom:12px;">Stripe connected — verification still pending.</p>' +
+              '<a href="https://dashboard.stripe.com" target="_blank" rel="noopener" class="save-btn" style="display:inline-block;text-decoration:none;font-size:.85rem;padding:8px 16px;">Complete verification on Stripe →</a>';
+          }
+          // Clear the hash so a reload doesn't re-trigger the sync
+          history.replaceState(null, '', window.location.pathname);
+        })
+        .catch(function() {
+          if (cardSection) cardSection.innerHTML += '<p style="font-size:.8rem;color:var(--red);margin-top:8px;">Could not verify status — please refresh.</p>';
+        });
+      })();
     }
     if (window.location.hash === '#stripe-error') {
       alert('Stripe connection failed. Please try again.');
     }
     var VALIDATE_API = 'https://kypier.com/validate-domain';
-    var SAVED_DOMAIN = '';  // domain already in host config
+    var SAVED_DOMAIN = 'kaributrove.com';  // domain already in host config
     var domainValidated = false;             // becomes true after a successful validate call
 
     // ── Per-listing blocked date state ─────────────────────────────

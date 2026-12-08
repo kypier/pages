@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://directbooking.kypier.com/h/karibu-trove/sitemap.xml
+Sitemap: https://kaributrove.com/sitemap.xml
 
 # Content signals
 search: yes
